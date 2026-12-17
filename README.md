@@ -8,9 +8,9 @@
 
 [![My Skills](https://skills-icons.vercel.app/api/icons?i=kotlin,jetpackcompose,javascript,vue,cs,python,java,typescript,blender,unity,androidstudio,ps,cpp&theme=light)](https://skillicons.dev)
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-798%20hrs%206%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-798%20hrs%2038%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-168%20hrs%2035%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-169%20hrs%2048%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-4.43%20million%20lines%20of%20code-blue?style=flat)
 
@@ -39,42 +39,42 @@ Sunday                   2298 commits        ████░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    22 hrs 51 mins      █████████████████████░░░░   82.07 % 
-Kotlin                   2 hrs 16 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.19 % 
-Groovy                   1 hr 22 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.96 % 
-Markdown                 42 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.53 % 
-TOML                     27 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.67 % 
+Other                    21 hrs 19 mins      ████████████████████░░░░░   79.27 % 
+Kotlin                   2 hrs 8 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.99 % 
+Groovy                   1 hr 22 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.13 % 
+Markdown                 1 hr 6 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.13 % 
+TOML                     25 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.61 % 
 
 🔥 Editors: 
-Edge                     15 hrs 37 mins      ██████████████░░░░░░░░░░░   56.08 % 
-NetEaseCloudMusic        2 hrs 27 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.83 % 
-Android Studio           2 hrs 16 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.19 % 
-OpenCode                 1 hr 53 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.82 % 
-Word                     1 hr 41 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.08 % 
+Edge                     16 hrs 3 mins       ███████████████░░░░░░░░░░   59.71 % 
+Android Studio           2 hrs 32 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.46 % 
+PowerPoint               1 hr 53 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.01 % 
+NetEaseCloudMusic        1 hr 46 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.61 % 
+OpenCode                 1 hr 15 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.66 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs 27 mins (16.0%)
+⏱ AI Coding Time: 4 hrs 34 mins (17.04%)
 
-✍️ 205 lines written by AI, 479 lines written by hand (29.97% AI-written)
+✍️ 301 lines written by AI, 457 lines written by hand (39.71% AI-written)
 
-🔤 7,645,489 Input Tokens, 632,229 Output Tokens
+🔤 8,471,697 Input Tokens, 788,799 Output Tokens
 
-💵 $174.91 Estimated AI Cost This Week
+💵 $173.57 Estimated AI Cost This Week
 
-🧠 33 AI Sessions, 96 AI Prompts
+🧠 34 AI Sessions, 96 AI Prompts
 
-Ember                    205 lines           █████████████████████████   100.00 % 
+Ember                    217 lines           ██████████████████░░░░░░░   70.92 % 
+M                        89 lines            ███████░░░░░░░░░░░░░░░░░░   29.08 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-M                        0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 29.97% of written lines came from AI
-📄 Detailed Prompter — average 688 characters per prompt
+⚖️ Balanced with AI — 39.71% of written lines came from AI
+📄 Detailed Prompter — average 982 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🔍 Hands-On Reviewer — 70.2% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 60.1% of changed lines were hand-edited
 ```
 
 
