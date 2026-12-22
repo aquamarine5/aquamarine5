@@ -8,29 +8,29 @@
 
 [![My Skills](https://skills-icons.vercel.app/api/icons?i=kotlin,jetpackcompose,javascript,vue,cs,python,java,typescript,blender,unity,androidstudio,ps,cpp&theme=light)](https://skillicons.dev)
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-802%20hrs%2041%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-803%20hrs%2036%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-175%20hrs%2049%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-176%20hrs%2049%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-4.43%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                2049 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.85 % 
-🌆 Daytime                4385 commits        ████████░░░░░░░░░░░░░░░░░   31.78 % 
-🌃 Evening                6123 commits        ███████████░░░░░░░░░░░░░░   44.37 % 
+🌞 Morning                2048 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.84 % 
+🌆 Daytime                4384 commits        ████████░░░░░░░░░░░░░░░░░   31.76 % 
+🌃 Evening                6131 commits        ███████████░░░░░░░░░░░░░░   44.41 % 
 🌙 Night                  1242 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   09.00 % 
 ```
 📅 **I'm Most Productive on Sunday** 
 
 ```text
-Monday                   1841 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.34 % 
+Monday                   1854 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.43 % 
 Tuesday                  1887 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.67 % 
-Wednesday                1743 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.63 % 
-Thursday                 2021 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.65 % 
-Friday                   2009 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.56 % 
-Saturday                 2000 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.49 % 
+Wednesday                1742 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.62 % 
+Thursday                 2020 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.63 % 
+Friday                   2005 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.52 % 
+Saturday                 1999 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.48 % 
 Sunday                   2298 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.65 % 
 ```
 
@@ -39,41 +39,41 @@ Sunday                   2298 commits        ████░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    22 hrs 48 mins      ███████████████░░░░░░░░░░   59.83 % 
-Markdown                 2 hrs 50 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.47 % 
-Kotlin                   2 hrs 43 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.13 % 
-Python                   1 hr 37 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.25 % 
-JSON                     1 hr 37 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.24 % 
+Other                    21 hrs 34 mins      ████████████████░░░░░░░░░   63.49 % 
+Kotlin                   1 hr 57 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.74 % 
+Markdown                 1 hr 55 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.66 % 
+JSON                     1 hr 30 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.43 % 
+Groovy                   1 hr 26 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.26 % 
 
 🔥 Editors: 
-Edge                     16 hrs 13 mins      ███████████░░░░░░░░░░░░░░   42.58 % 
-PowerPoint               9 hrs 42 mins       ██████░░░░░░░░░░░░░░░░░░░   25.45 % 
-Unknown Editor           3 hrs 31 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.24 % 
-Android Studio           2 hrs 53 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.59 % 
-NetEaseCloudMusic        2 hrs 11 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.77 % 
+Edge                     14 hrs 46 mins      ███████████░░░░░░░░░░░░░░   43.49 % 
+PowerPoint               6 hrs 11 mins       █████░░░░░░░░░░░░░░░░░░░░   18.20 % 
+Unknown Editor           3 hrs 36 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.64 % 
+Android Studio           3 hrs 31 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.36 % 
+NetEaseCloudMusic        2 hrs 18 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.80 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 8 hrs 58 mins (23.53%)
+⏱ AI Coding Time: 9 hrs 51 mins (29.04%)
 
-✍️ 4,344 lines written by AI, 54 lines written by hand (98.77% AI-written)
+✍️ 3,761 lines written by AI, 45 lines written by hand (98.82% AI-written)
 
-🔤 23,107,243 Input Tokens, 2,205,534 Output Tokens
+🔤 17,973,583 Input Tokens, 2,015,472 Output Tokens
 
-💵 $1201.49 Estimated AI Cost This Week
+💵 $1101.70 Estimated AI Cost This Week
 
-🧠 53 AI Sessions, 274 AI Prompts
+🧠 48 AI Sessions, 234 AI Prompts
 
-GLM                      2,596 lines         ███████████████░░░░░░░░░░   59.05 % 
-Ember                    956 lines           █████░░░░░░░░░░░░░░░░░░░░   21.75 % 
-DeepSeek                 844 lines           █████░░░░░░░░░░░░░░░░░░░░   19.20 % 
+GLM                      2,596 lines         █████████████████░░░░░░░░   68.26 % 
+DeepSeek                 844 lines           ██████░░░░░░░░░░░░░░░░░░░   22.19 % 
+Ember                    363 lines           ██░░░░░░░░░░░░░░░░░░░░░░░   09.55 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.77% of written lines came from AI
-📚 Verbose Prompter — average 1,746 characters per prompt
+🤖 AI-Driven — 98.82% of written lines came from AI
+📄 Detailed Prompter — average 1,404 characters per prompt
 🔁 Iterative Prompter — average 5 prompts per session
 🚀 High AI Trust — 1.43% of changed lines were hand-edited
 ```
