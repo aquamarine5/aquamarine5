@@ -8,9 +8,9 @@
 
 [![My Skills](https://skills-icons.vercel.app/api/icons?i=kotlin,jetpackcompose,javascript,vue,cs,python,java,typescript,blender,unity,androidstudio,ps,cpp&theme=light)](https://skillicons.dev)
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-813%20hrs%2039%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-814%20hrs%209%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-184%20hrs%2033%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-186%20hrs%2030%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-4.43%20million%20lines%20of%20code-blue?style=flat)
 
@@ -39,44 +39,44 @@ Sunday                   2298 commits        ████░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    16 hrs 33 mins      ██████████████░░░░░░░░░░░   54.70 % 
-Markdown                 3 hrs 8 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.40 % 
-Python                   2 hrs 57 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.76 % 
-Kotlin                   1 hr 54 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.31 % 
-JavaScript               1 hr 41 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.57 % 
+Other                    20 hrs 44 mins      ████████████████░░░░░░░░░   63.59 % 
+Python                   2 hrs 52 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.82 % 
+Markdown                 2 hrs 37 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.02 % 
+JavaScript               2 hrs 11 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.70 % 
+Kotlin                   1 hr 52 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.75 % 
 
 🔥 Editors: 
-Word                     13 hrs 16 mins      ███████████░░░░░░░░░░░░░░   43.83 % 
-Edge                     7 hrs 23 mins       ██████░░░░░░░░░░░░░░░░░░░   24.42 % 
-Unknown Editor           2 hrs 39 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.75 % 
-NetEaseCloudMusic        2 hrs 13 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.33 % 
-code                     2 hrs 11 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.26 % 
+Word                     11 hrs 51 mins      █████████░░░░░░░░░░░░░░░░   36.36 % 
+Edge                     9 hrs 9 mins        ███████░░░░░░░░░░░░░░░░░░   28.07 % 
+Unknown Editor           3 hrs 28 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.67 % 
+NetEaseCloudMusic        3 hrs 22 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.33 % 
+code                     2 hrs 59 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.15 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 8 hrs 43 mins (28.81%)
+⏱ AI Coding Time: 9 hrs 41 mins (29.7%)
 
-✍️ 13,213 lines written by AI, 22 lines written by hand (99.83% AI-written)
+✍️ 12,569 lines written by AI, 20 lines written by hand (99.84% AI-written)
 
-🔤 18,607,146 Input Tokens, 2,372,389 Output Tokens
+🔤 18,478,930 Input Tokens, 2,556,289 Output Tokens
 
-💵 $1536.40 Estimated AI Cost This Week
+💵 $1434.20 Estimated AI Cost This Week
 
-🧠 41 AI Sessions, 253 AI Prompts
+🧠 39 AI Sessions, 239 AI Prompts
 
-DeepSeek                 4,834 lines         █████████░░░░░░░░░░░░░░░░   36.27 % 
-GLM                      4,814 lines         █████████░░░░░░░░░░░░░░░░   36.12 % 
-Tencent Hy               2,261 lines         ████░░░░░░░░░░░░░░░░░░░░░   16.96 % 
-Code                     1,419 lines         ███░░░░░░░░░░░░░░░░░░░░░░   10.65 % 
+GLM                      4,814 lines         █████████░░░░░░░░░░░░░░░░   37.95 % 
+DeepSeek                 4,190 lines         ████████░░░░░░░░░░░░░░░░░   33.03 % 
+Tencent Hy               2,261 lines         ████░░░░░░░░░░░░░░░░░░░░░   17.83 % 
+Code                     1,419 lines         ███░░░░░░░░░░░░░░░░░░░░░░   11.19 % 
 Ember                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.83% of written lines came from AI
-📄 Detailed Prompter — average 1,471 characters per prompt
+🤖 AI-Driven — 99.84% of written lines came from AI
+📄 Detailed Prompter — average 802 characters per prompt
 🔁 Iterative Prompter — average 6 prompts per session
-🚀 High AI Trust — 1.33% of changed lines were hand-edited
+🚀 High AI Trust — 1.38% of changed lines were hand-edited
 ```
 
 
