@@ -341,7 +341,45 @@ function buildTrendCurve(stats) {
   const path = monotonePath(points);
   const areaPath = `${path}L${xEnd} ${baseline}L${xStart} ${baseline}Z`;
   const end = points[points.length - 1];
-  return { path, areaPath, endX: end[0], endY: end[1], baseline, xStart, xEnd };
+  return { path, areaPath, points, endX: end[0], endY: end[1], baseline, xStart, xEnd };
+}
+
+// Pure-CSS hover tooltips (no JS): GitHub README embeds SVG via <img> through
+// Camo, which blocks scripts but allows inline CSS :hover. Each day gets a
+// transparent vertical band; hovering reveals a guide line, point highlight,
+// and a tooltip card clamped inside the card bounds.
+function renderHoverLayer(stats, curve, t) {
+  const dates = stats.dates || [];
+  const values = stats.daily || [];
+  const points = curve.points || [];
+  const tipW = 176;
+  const tipH = 52;
+  const minLeft = 12;
+  const maxRight = WIDTH - 12;
+  const parts = [];
+
+  points.forEach(([x, y], i) => {
+    const left = i === 0 ? curve.xStart - 4 : (points[i - 1][0] + x) / 2;
+    const right = i === points.length - 1 ? curve.xEnd + 4 : (x + points[i + 1][0]) / 2;
+    let tipX = Math.max(minLeft, Math.min(maxRight - tipW, x - tipW / 2));
+    let tipY = y - tipH - 12;
+    if (tipY < 46) tipY = y + 14;
+    tipY = Math.max(46, Math.min(curve.baseline - tipH, tipY));
+
+    const dateLabel = dates[i] || '';
+    const exact = Math.round(Number(values[i]) || 0).toLocaleString('en-US');
+    parts.push(`  <g class="day-hover">
+    <rect x="${left.toFixed(2)}" y="44" width="${(right - left).toFixed(2)}" height="180" fill="#ffffff" fill-opacity="0"/>
+    <g class="day-detail">
+      <line x1="${x.toFixed(2)}" y1="46" x2="${x.toFixed(2)}" y2="${curve.baseline}" stroke="${t.accent}" stroke-opacity=".45" stroke-dasharray="3 3"/>
+      <circle cx="${x.toFixed(2)}" cy="${y.toFixed(2)}" r="5" fill="${t.accent}" stroke="${t.cardBg}" stroke-width="2"/>
+      <rect x="${tipX.toFixed(2)}" y="${tipY.toFixed(2)}" width="${tipW}" height="${tipH}" rx="8" fill="${t.cardBg}" stroke="${t.accent}" stroke-opacity=".6" stroke-width="1"/>
+      <text class="mono" x="${(tipX + 13).toFixed(2)}" y="${(tipY + 20).toFixed(2)}" font-size="11.5" fill="${t.muted}">${escapeXml(dateLabel)}</text>
+      <text class="mono" x="${(tipX + 13).toFixed(2)}" y="${(tipY + 39).toFixed(2)}" font-size="13" font-weight="600" fill="${t.number}">${escapeXml(exact)}<tspan font-weight="400" font-size="10.5" fill="${t.muted}"> tokens</tspan></text>
+    </g>
+  </g>`);
+  });
+  return parts.join('\n');
 }
 
 function renderColumns(stats, t, theme) {
@@ -399,6 +437,7 @@ function renderSvg(stats, theme) {
     ? ` · ${Math.round(streak)}-day streak`
     : '';
   const curve = buildTrendCurve(stats);
+  const hoverLayerSvg = renderHoverLayer(stats, curve, t);
   const peakText = stats.peak > 0 ? formatCompact(stats.peak) : '—';
   const dates = stats.dates || [];
   const startDate = dates.length ? formatShortDate(dates[0]) : '';
@@ -434,6 +473,8 @@ ${FONTS.faces.map((f) => `    @font-face { font-family: '${f.family}'; font-styl
     .flow { stroke-dasharray: .1 .9; stroke-dashoffset: 1; animation: flowMove 4.6s linear 1.9s infinite; }
     .bar { transform-box: fill-box; transform-origin: left center; animation: growBar .9s cubic-bezier(.2,.8,.2,1) both; }
     .meta { animation: fade .8s ease-out both; }
+    .day-detail { opacity: 0; transition: opacity .12s ease-out; pointer-events: none; }
+    .day-hover:hover .day-detail { opacity: 1; }
     @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
     @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
     @keyframes flowMove { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
@@ -441,6 +482,7 @@ ${FONTS.faces.map((f) => `    @font-face { font-family: '${f.family}'; font-styl
     @keyframes growBar { from { transform: scaleX(0); } to { transform: scaleX(1); } }
     @media (prefers-reduced-motion: reduce) {
       .line, .area, .now, .bar, .meta { animation: none; }
+      .day-detail { transition: none; }
       .flow, .flow-glow, .pulse { display: none; }
     }
   </style>
@@ -454,6 +496,7 @@ ${FONTS.faces.map((f) => `    @font-face { font-family: '${f.family}'; font-styl
   <path class="flow" pathLength="1" d="${curve.path}" stroke="${t.flow}" stroke-width="2.8" stroke-linecap="round"/>
   <circle class="pulse" cx="${curve.endX}" cy="${curve.endY}" r="4.5" fill="${t.accent}"/>
   <circle class="now" cx="${curve.endX}" cy="${curve.endY}" r="3.2" fill="${t.accent}" stroke="${t.cardBg}" stroke-width="1.2"/>
+${hoverLayerSvg}
   <text class="mono meta" x="${curve.xStart}" y="214" text-anchor="start" font-size="12" fill="${t.muted}">${escapeXml(startDate)}</text>
   <text class="mono meta" x="${WIDTH / 2}" y="214" text-anchor="middle" font-size="12" fill="${t.muted}">${escapeXml(midDate)}</text>
   <text class="mono meta" x="${curve.xEnd}" y="214" text-anchor="end" font-size="12" fill="${t.muted}">${escapeXml(endDate)}</text>
