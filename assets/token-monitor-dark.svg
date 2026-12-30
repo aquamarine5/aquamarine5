@@ -1,14 +1,14 @@
-<svg width="840" height="292" viewBox="0 0 840 292" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
-  <title id="title">aquamarine5 Token Usage Trend</title>
-  <desc id="desc">Trend of the last 30 days for aquamarine5, peak 237.1M, 8,122,557,839 tokens · 35-day streak.</desc>
+<svg width="840" height="566" viewBox="0 0 840 566" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">aquamarine5 Token Usage</title>
+  <desc id="desc">Trend of the last 30 days and model breakdowns for aquamarine5, peak 237.14M, 8,140,173,138 tokens · 35-day streak.</desc>
   <defs>
-    <linearGradient id="areaGrad" x1="0" y1="66" x2="0" y2="206" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#79bdf2" stop-opacity=".34"/>
-      <stop offset=".65" stop-color="#79bdf2" stop-opacity=".1"/>
+    <linearGradient id="areaGrad" x1="0" y1="58" x2="0" y2="188" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#79bdf2" stop-opacity=".32"/>
+      <stop offset=".65" stop-color="#79bdf2" stop-opacity=".09"/>
       <stop offset="1" stop-color="#79bdf2" stop-opacity="0"/>
     </linearGradient>
     <filter id="glow" x="-5%" y="-30%" width="110%" height="160%">
-      <feGaussianBlur stdDeviation="3.2"/>
+      <feGaussianBlur stdDeviation="3"/>
     </filter>
   </defs>
   <style>
@@ -17,25 +17,143 @@
     .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
     .mono { font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-variant-numeric: tabular-nums; }
     .cjk { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif; }
-    .line { stroke-dasharray: 1; stroke-dashoffset: 0; animation: draw 2.2s cubic-bezier(.4,0,.2,1) .2s both; }
-    .area { animation: fade 1.6s ease-out 1.1s both; }
-    .now { transform-box: fill-box; transform-origin: center; animation: fade .5s ease-out 2.2s both; }
+    .line { stroke-dasharray: 1; stroke-dashoffset: 0; animation: draw 1.8s cubic-bezier(.4,0,.2,1) .1s both; }
+    .area { animation: fade 1.4s ease-out .9s both; }
+    .now { animation: fade .4s ease-out 1.8s both; }
+    .pulse { transform-box: fill-box; transform-origin: center; animation: pulseRing 2.6s ease-out 2s infinite; }
+    .flow-glow { stroke-dasharray: .12 .88; stroke-dashoffset: 1; animation: flowMove 4.6s linear 1.9s infinite; }
+    .flow { stroke-dasharray: .1 .9; stroke-dashoffset: 1; animation: flowMove 4.6s linear 1.9s infinite; }
+    .bar { transform-box: fill-box; transform-origin: left center; animation: growBar .9s cubic-bezier(.2,.8,.2,1) both; }
     .meta { animation: fade .8s ease-out both; }
     @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
     @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes flowMove { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+    @keyframes pulseRing { 0% { transform: scale(1); opacity: .55; } 100% { transform: scale(3.8); opacity: 0; } }
+    @keyframes growBar { from { transform: scaleX(0); } to { transform: scaleX(1); } }
     @media (prefers-reduced-motion: reduce) {
-      .line, .area, .now, .meta { animation: none; }
+      .line, .area, .now, .bar, .meta { animation: none; }
+      .flow, .flow-glow, .pulse { display: none; }
     }
   </style>
-  <rect x="0.5" y="0.5" width="839" height="291" rx="14" fill="#262828" stroke="#383b3b"/>
-  <text class="cjk meta" x="26" y="40" fill="#c9d1d9" font-size="16" font-weight="600">TOKEN 趋势</text>
-  <text class="mono meta" x="814" y="40" text-anchor="end" font-size="13.5" fill="#8b949e" letter-spacing=".2">峰值 <tspan fill="#c9d1d9">237.1M</tspan></text>
-  <path class="area" d="M26 157.44C35.06 136.81 44.11 95.54 53.17 95.54C62.23 95.54 71.29 190.08 80.34 195.65C89.4 201.23 98.46 204.78 107.52 204.78C116.57 204.78 125.63 175.86 134.69 172.29C143.75 168.73 152.8 169.5 161.86 165.9C170.92 162.29 179.98 130.83 189.03 130.83C198.09 130.83 207.15 184.98 216.21 184.98C225.26 184.98 234.32 162.48 243.38 162.48C252.44 162.48 261.49 178.07 270.55 178.07C279.61 178.07 288.67 121.29 297.72 121.29C306.78 121.29 315.84 153.41 324.9 156.9C333.95 160.38 343.01 163.02 352.07 163.02C361.13 163.02 370.18 151.41 379.24 142.11C388.3 132.81 397.36 100.21 406.41 100.21C415.47 100.21 424.53 129.53 433.59 129.53C442.64 129.53 451.7 80.63 460.76 80.63C469.82 80.63 478.87 93.09 487.93 103.88C496.99 114.67 506.05 157.16 515.1 157.16C524.16 157.16 533.22 142.01 542.28 137.41C551.33 132.8 560.39 132.52 569.45 126.78C578.51 121.04 587.56 86.72 596.62 81.49C605.68 76.26 614.74 72 623.79 72C632.85 72 641.91 172.73 650.97 172.73C660.02 172.73 669.08 154.09 678.14 154.09C687.2 154.09 696.25 164.57 705.31 164.57C714.37 164.57 723.43 107.81 732.48 107.81C741.54 107.81 750.6 145.12 759.66 149.02C768.71 152.93 777.77 151.88 786.83 155.85C795.89 159.83 804.94 187.24 814 202.93L814 206L26 206Z" fill="url(#areaGrad)"/>
-  <path class="line" pathLength="1" d="M26 157.44C35.06 136.81 44.11 95.54 53.17 95.54C62.23 95.54 71.29 190.08 80.34 195.65C89.4 201.23 98.46 204.78 107.52 204.78C116.57 204.78 125.63 175.86 134.69 172.29C143.75 168.73 152.8 169.5 161.86 165.9C170.92 162.29 179.98 130.83 189.03 130.83C198.09 130.83 207.15 184.98 216.21 184.98C225.26 184.98 234.32 162.48 243.38 162.48C252.44 162.48 261.49 178.07 270.55 178.07C279.61 178.07 288.67 121.29 297.72 121.29C306.78 121.29 315.84 153.41 324.9 156.9C333.95 160.38 343.01 163.02 352.07 163.02C361.13 163.02 370.18 151.41 379.24 142.11C388.3 132.81 397.36 100.21 406.41 100.21C415.47 100.21 424.53 129.53 433.59 129.53C442.64 129.53 451.7 80.63 460.76 80.63C469.82 80.63 478.87 93.09 487.93 103.88C496.99 114.67 506.05 157.16 515.1 157.16C524.16 157.16 533.22 142.01 542.28 137.41C551.33 132.8 560.39 132.52 569.45 126.78C578.51 121.04 587.56 86.72 596.62 81.49C605.68 76.26 614.74 72 623.79 72C632.85 72 641.91 172.73 650.97 172.73C660.02 172.73 669.08 154.09 678.14 154.09C687.2 154.09 696.25 164.57 705.31 164.57C714.37 164.57 723.43 107.81 732.48 107.81C741.54 107.81 750.6 145.12 759.66 149.02C768.71 152.93 777.77 151.88 786.83 155.85C795.89 159.83 804.94 187.24 814 202.93" stroke="#58a6ff" stroke-opacity=".35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
-  <path class="line" pathLength="1" d="M26 157.44C35.06 136.81 44.11 95.54 53.17 95.54C62.23 95.54 71.29 190.08 80.34 195.65C89.4 201.23 98.46 204.78 107.52 204.78C116.57 204.78 125.63 175.86 134.69 172.29C143.75 168.73 152.8 169.5 161.86 165.9C170.92 162.29 179.98 130.83 189.03 130.83C198.09 130.83 207.15 184.98 216.21 184.98C225.26 184.98 234.32 162.48 243.38 162.48C252.44 162.48 261.49 178.07 270.55 178.07C279.61 178.07 288.67 121.29 297.72 121.29C306.78 121.29 315.84 153.41 324.9 156.9C333.95 160.38 343.01 163.02 352.07 163.02C361.13 163.02 370.18 151.41 379.24 142.11C388.3 132.81 397.36 100.21 406.41 100.21C415.47 100.21 424.53 129.53 433.59 129.53C442.64 129.53 451.7 80.63 460.76 80.63C469.82 80.63 478.87 93.09 487.93 103.88C496.99 114.67 506.05 157.16 515.1 157.16C524.16 157.16 533.22 142.01 542.28 137.41C551.33 132.8 560.39 132.52 569.45 126.78C578.51 121.04 587.56 86.72 596.62 81.49C605.68 76.26 614.74 72 623.79 72C632.85 72 641.91 172.73 650.97 172.73C660.02 172.73 669.08 154.09 678.14 154.09C687.2 154.09 696.25 164.57 705.31 164.57C714.37 164.57 723.43 107.81 732.48 107.81C741.54 107.81 750.6 145.12 759.66 149.02C768.71 152.93 777.77 151.88 786.83 155.85C795.89 159.83 804.94 187.24 814 202.93" stroke="#79bdf2" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle class="now" cx="814" cy="202.9272807323931" r="3" fill="#79bdf2"/>
-  <text class="mono meta" x="26" y="234" text-anchor="start" font-size="12.5" fill="#8b949e">12/1</text>
-  <text class="mono meta" x="420" y="234" text-anchor="middle" font-size="12.5" fill="#8b949e">12/16</text>
-  <text class="mono meta" x="814" y="234" text-anchor="end" font-size="12.5" fill="#8b949e">12/30</text>
-  <text class="mono meta" x="420" y="271" text-anchor="middle" font-size="13.5" letter-spacing=".2"><tspan fill="#c9d1d9">8,122,557,839 tokens</tspan><tspan fill="#8b949e"> · 35-day streak</tspan></text>
+  <rect x="0.5" y="0.5" width="839" height="565" rx="14" fill="#262828" stroke="#383b3b"/>
+  <text class="cjk meta" x="24" y="38" fill="#c9d1d9" font-size="16" font-weight="600">TOKEN 趋势</text>
+  <text class="mono meta" x="816" y="38" text-anchor="end" font-size="12.5" fill="#8b949e" letter-spacing=".2">峰值 <tspan fill="#e6edf3">237.14M</tspan></text>
+  <path class="area" d="M24 143.07C33.1 123.97 42.21 85.78 51.31 85.78C60.41 85.78 69.52 173.27 78.62 178.43C87.72 183.58 96.83 186.87 105.93 186.87C115.03 186.87 124.14 160.11 133.24 156.81C142.34 153.51 151.45 154.23 160.55 150.89C169.66 147.55 178.76 118.44 187.86 118.44C196.97 118.44 206.07 168.55 215.17 168.55C224.28 168.55 233.38 147.73 242.48 147.73C251.59 147.73 260.69 162.16 269.79 162.16C278.9 162.16 288 109.61 297.1 109.61C306.21 109.61 315.31 139.34 324.41 142.56C333.52 145.78 342.62 148.23 351.72 148.23C360.83 148.23 369.93 137.48 379.03 128.88C388.14 120.27 397.24 90.1 406.34 90.1C415.45 90.1 424.55 117.24 433.66 117.24C442.76 117.24 451.86 71.99 460.97 71.99C470.07 71.99 479.17 83.51 488.28 93.5C497.38 103.49 506.48 142.81 515.59 142.81C524.69 142.81 533.79 128.79 542.9 124.52C552 120.26 561.1 120 570.21 114.69C579.31 109.38 588.41 77.62 597.52 72.78C606.62 67.94 615.72 64 624.83 64C633.93 64 643.03 157.22 652.14 157.22C661.24 157.22 670.34 139.97 679.45 139.97C688.55 139.97 697.66 149.66 706.76 149.66C715.86 149.66 724.97 97.13 734.07 97.13C743.17 97.13 752.28 131.66 761.38 135.27C770.48 138.89 779.59 138.04 788.69 141.6C797.79 145.16 806.9 164.5 816 175.95L816 188L24 188Z" fill="url(#areaGrad)"/>
+  <path class="line" pathLength="1" d="M24 143.07C33.1 123.97 42.21 85.78 51.31 85.78C60.41 85.78 69.52 173.27 78.62 178.43C87.72 183.58 96.83 186.87 105.93 186.87C115.03 186.87 124.14 160.11 133.24 156.81C142.34 153.51 151.45 154.23 160.55 150.89C169.66 147.55 178.76 118.44 187.86 118.44C196.97 118.44 206.07 168.55 215.17 168.55C224.28 168.55 233.38 147.73 242.48 147.73C251.59 147.73 260.69 162.16 269.79 162.16C278.9 162.16 288 109.61 297.1 109.61C306.21 109.61 315.31 139.34 324.41 142.56C333.52 145.78 342.62 148.23 351.72 148.23C360.83 148.23 369.93 137.48 379.03 128.88C388.14 120.27 397.24 90.1 406.34 90.1C415.45 90.1 424.55 117.24 433.66 117.24C442.76 117.24 451.86 71.99 460.97 71.99C470.07 71.99 479.17 83.51 488.28 93.5C497.38 103.49 506.48 142.81 515.59 142.81C524.69 142.81 533.79 128.79 542.9 124.52C552 120.26 561.1 120 570.21 114.69C579.31 109.38 588.41 77.62 597.52 72.78C606.62 67.94 615.72 64 624.83 64C633.93 64 643.03 157.22 652.14 157.22C661.24 157.22 670.34 139.97 679.45 139.97C688.55 139.97 697.66 149.66 706.76 149.66C715.86 149.66 724.97 97.13 734.07 97.13C743.17 97.13 752.28 131.66 761.38 135.27C770.48 138.89 779.59 138.04 788.69 141.6C797.79 145.16 806.9 164.5 816 175.95" stroke="#58a6ff" stroke-opacity=".32" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+  <path class="line" pathLength="1" d="M24 143.07C33.1 123.97 42.21 85.78 51.31 85.78C60.41 85.78 69.52 173.27 78.62 178.43C87.72 183.58 96.83 186.87 105.93 186.87C115.03 186.87 124.14 160.11 133.24 156.81C142.34 153.51 151.45 154.23 160.55 150.89C169.66 147.55 178.76 118.44 187.86 118.44C196.97 118.44 206.07 168.55 215.17 168.55C224.28 168.55 233.38 147.73 242.48 147.73C251.59 147.73 260.69 162.16 269.79 162.16C278.9 162.16 288 109.61 297.1 109.61C306.21 109.61 315.31 139.34 324.41 142.56C333.52 145.78 342.62 148.23 351.72 148.23C360.83 148.23 369.93 137.48 379.03 128.88C388.14 120.27 397.24 90.1 406.34 90.1C415.45 90.1 424.55 117.24 433.66 117.24C442.76 117.24 451.86 71.99 460.97 71.99C470.07 71.99 479.17 83.51 488.28 93.5C497.38 103.49 506.48 142.81 515.59 142.81C524.69 142.81 533.79 128.79 542.9 124.52C552 120.26 561.1 120 570.21 114.69C579.31 109.38 588.41 77.62 597.52 72.78C606.62 67.94 615.72 64 624.83 64C633.93 64 643.03 157.22 652.14 157.22C661.24 157.22 670.34 139.97 679.45 139.97C688.55 139.97 697.66 149.66 706.76 149.66C715.86 149.66 724.97 97.13 734.07 97.13C743.17 97.13 752.28 131.66 761.38 135.27C770.48 138.89 779.59 138.04 788.69 141.6C797.79 145.16 806.9 164.5 816 175.95" stroke="#79bdf2" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="flow-glow" pathLength="1" d="M24 143.07C33.1 123.97 42.21 85.78 51.31 85.78C60.41 85.78 69.52 173.27 78.62 178.43C87.72 183.58 96.83 186.87 105.93 186.87C115.03 186.87 124.14 160.11 133.24 156.81C142.34 153.51 151.45 154.23 160.55 150.89C169.66 147.55 178.76 118.44 187.86 118.44C196.97 118.44 206.07 168.55 215.17 168.55C224.28 168.55 233.38 147.73 242.48 147.73C251.59 147.73 260.69 162.16 269.79 162.16C278.9 162.16 288 109.61 297.1 109.61C306.21 109.61 315.31 139.34 324.41 142.56C333.52 145.78 342.62 148.23 351.72 148.23C360.83 148.23 369.93 137.48 379.03 128.88C388.14 120.27 397.24 90.1 406.34 90.1C415.45 90.1 424.55 117.24 433.66 117.24C442.76 117.24 451.86 71.99 460.97 71.99C470.07 71.99 479.17 83.51 488.28 93.5C497.38 103.49 506.48 142.81 515.59 142.81C524.69 142.81 533.79 128.79 542.9 124.52C552 120.26 561.1 120 570.21 114.69C579.31 109.38 588.41 77.62 597.52 72.78C606.62 67.94 615.72 64 624.83 64C633.93 64 643.03 157.22 652.14 157.22C661.24 157.22 670.34 139.97 679.45 139.97C688.55 139.97 697.66 149.66 706.76 149.66C715.86 149.66 724.97 97.13 734.07 97.13C743.17 97.13 752.28 131.66 761.38 135.27C770.48 138.89 779.59 138.04 788.69 141.6C797.79 145.16 806.9 164.5 816 175.95" stroke="#58a6ff" stroke-opacity=".38" stroke-width="7" stroke-linecap="round"/>
+  <path class="flow" pathLength="1" d="M24 143.07C33.1 123.97 42.21 85.78 51.31 85.78C60.41 85.78 69.52 173.27 78.62 178.43C87.72 183.58 96.83 186.87 105.93 186.87C115.03 186.87 124.14 160.11 133.24 156.81C142.34 153.51 151.45 154.23 160.55 150.89C169.66 147.55 178.76 118.44 187.86 118.44C196.97 118.44 206.07 168.55 215.17 168.55C224.28 168.55 233.38 147.73 242.48 147.73C251.59 147.73 260.69 162.16 269.79 162.16C278.9 162.16 288 109.61 297.1 109.61C306.21 109.61 315.31 139.34 324.41 142.56C333.52 145.78 342.62 148.23 351.72 148.23C360.83 148.23 369.93 137.48 379.03 128.88C388.14 120.27 397.24 90.1 406.34 90.1C415.45 90.1 424.55 117.24 433.66 117.24C442.76 117.24 451.86 71.99 460.97 71.99C470.07 71.99 479.17 83.51 488.28 93.5C497.38 103.49 506.48 142.81 515.59 142.81C524.69 142.81 533.79 128.79 542.9 124.52C552 120.26 561.1 120 570.21 114.69C579.31 109.38 588.41 77.62 597.52 72.78C606.62 67.94 615.72 64 624.83 64C633.93 64 643.03 157.22 652.14 157.22C661.24 157.22 670.34 139.97 679.45 139.97C688.55 139.97 697.66 149.66 706.76 149.66C715.86 149.66 724.97 97.13 734.07 97.13C743.17 97.13 752.28 131.66 761.38 135.27C770.48 138.89 779.59 138.04 788.69 141.6C797.79 145.16 806.9 164.5 816 175.95" stroke="#d6ebff" stroke-width="2.8" stroke-linecap="round"/>
+  <circle class="pulse" cx="816" cy="175.94564029753707" r="4.5" fill="#79bdf2"/>
+  <circle class="now" cx="816" cy="175.94564029753707" r="3.2" fill="#79bdf2" stroke="#262828" stroke-width="1.2"/>
+  <text class="mono meta" x="24" y="214" text-anchor="start" font-size="12" fill="#8b949e">12/1</text>
+  <text class="mono meta" x="420" y="214" text-anchor="middle" font-size="12" fill="#8b949e">12/16</text>
+  <text class="mono meta" x="816" y="214" text-anchor="end" font-size="12" fill="#8b949e">12/30</text>
+  <line x1="24" y1="230" x2="816" y2="230" stroke="#353838"/>
+  <line x1="284" y1="246" x2="284" y2="506" stroke="#353838"/>
+  <line x1="556" y1="246" x2="556" y2="506" stroke="#353838"/>
+  <text class="cjk meta" x="24" y="260" fill="#c9d1d9" font-size="13.5" font-weight="600">今日 Token</text>
+  <text class="mono meta" x="272" y="260" text-anchor="end" fill="#8b949e" font-size="12">23.05M</text>
+  <g>
+    <title>hy4.1-flash-free: 13,325,354 tokens</title>
+    <text class="mono meta" x="24" y="295" fill="#c9d1d9" font-size="11">hy4.1-flash-free</text>
+    <text class="mono meta" x="272" y="295" text-anchor="end" fill="#8b949e" font-size="11">13.33M</text>
+    <rect x="24" y="301" width="248" height="7" rx="3.5" fill="#323636"/>
+    <rect class="bar" style="animation-delay: 0.35s" x="24" y="301" width="248.00" height="7" rx="3.5" fill="#0bc8a0"/>
+  </g>
+  <g>
+    <title>kimi-k3.2-flash: 9,727,773 tokens</title>
+    <text class="mono meta" x="24" y="333" fill="#c9d1d9" font-size="11">kimi-k3.2-flash</text>
+    <text class="mono meta" x="272" y="333" text-anchor="end" fill="#8b949e" font-size="11">9.73M</text>
+    <rect x="24" y="339" width="248" height="7" rx="3.5" fill="#323636"/>
+    <rect class="bar" style="animation-delay: 0.42s" x="24" y="339" width="181.04" height="7" rx="3.5" fill="#c6c9ff"/>
+  </g>
+  <text class="cjk meta" x="296" y="260" fill="#c9d1d9" font-size="13.5" font-weight="600">本月 Token</text>
+  <text class="mono meta" x="544" y="260" text-anchor="end" fill="#8b949e" font-size="12">3.3B</text>
+  <g>
+    <title>meta/muse-ember-1.1:free: 706,934,640 tokens</title>
+    <text class="mono meta" x="296" y="295" fill="#c9d1d9" font-size="11">meta/muse-ember-1.1:free</text>
+    <text class="mono meta" x="544" y="295" text-anchor="end" fill="#8b949e" font-size="11">706.93M</text>
+    <rect x="296" y="301" width="248" height="7" rx="3.5" fill="#323636"/>
+    <rect class="bar" style="animation-delay: 0.47s" x="296" y="301" width="110.75" height="7" rx="3.5" fill="#1d65c1"/>
+  </g>
+  <g>
+    <title>muse-ember-1.1-free: 302,323,088 tokens</title>
+    <text class="mono meta" x="296" y="333" fill="#c9d1d9" font-size="11">muse-ember-1.1-free</text>
+    <text class="mono meta" x="544" y="333" text-anchor="end" fill="#8b949e" font-size="11">302.32M</text>
+    <rect x="296" y="339" width="248" height="7" rx="3.5" fill="#323636"/>
+    <rect class="bar" style="animation-delay: 0.54s" x="296" y="339" width="47.36" height="7" rx="3.5" fill="#f0d66a"/>
+  </g>
+  <g>
+    <title>deepseek-v4.1-flash: 260,537,733 tokens</title>
+    <text class="mono meta" x="296" y="371" fill="#c9d1d9" font-size="11">deepseek-v4.1-flash</text>
+    <text class="mono meta" x="544" y="371" text-anchor="end" fill="#8b949e" font-size="11">260.54M</text>
+    <rect x="296" y="377" width="248" height="7" rx="3.5" fill="#323636"/>
+    <rect class="bar" style="animation-delay: 0.61s" x="296" y="377" width="40.82" height="7" rx="3.5" fill="#4d6bfe"/>
+  </g>
+  <g>
+    <title>hy4-flash-free: 243,466,588 tokens</title>
+    <text class="mono meta" x="296" y="409" fill="#c9d1d9" font-size="11">hy4-flash-free</text>
+    <text class="mono meta" x="544" y="409" text-anchor="end" fill="#8b949e" font-size="11">243.47M</text>
+    <rect x="296" y="415" width="248" height="7" rx="3.5" fill="#323636"/>
+    <rect class="bar" style="animation-delay: 0.68s" x="296" y="415" width="38.14" height="7" rx="3.5" fill="#0bc8a0"/>
+  </g>
+  <g>
+    <title>glm-5.4: 199,975,454 tokens</title>
+    <text class="mono meta" x="296" y="447" fill="#c9d1d9" font-size="11">glm-5.4</text>
+    <text class="mono meta" x="544" y="447" text-anchor="end" fill="#8b949e" font-size="11">199.98M</text>
+    <rect x="296" y="453" width="248" height="7" rx="3.5" fill="#323636"/>
+    <rect class="bar" style="animation-delay: 0.75s" x="296" y="453" width="31.33" height="7" rx="3.5" fill="#4b2e83"/>
+  </g>
+  <g>
+    <title>其他: 1,583,040,713 tokens</title>
+    <text class="cjk meta" x="296" y="485" fill="#8b949e" font-size="11">其他</text>
+    <text class="mono meta" x="544" y="485" text-anchor="end" fill="#8b949e" font-size="11">1.58B</text>
+    <rect x="296" y="491" width="248" height="7" rx="3.5" fill="#323636"/>
+    <rect class="bar" style="animation-delay: 0.82s" x="296" y="491" width="248.00" height="7" rx="3.5" fill="#6e7681"/>
+  </g>
+  <text class="cjk meta" x="568" y="260" fill="#c9d1d9" font-size="13.5" font-weight="600">总计 Token</text>
+  <text class="mono meta" x="816" y="260" text-anchor="end" fill="#8b949e" font-size="12">8.14B</text>
+  <g>
+    <title>deepseek-v4.1-flash-1017: 794,884,252 tokens</title>
+    <text class="mono meta" x="568" y="295" fill="#c9d1d9" font-size="11">deepseek-v4.1-flash-1017</text>
+    <text class="mono meta" x="816" y="295" text-anchor="end" fill="#8b949e" font-size="11">794.88M</text>
+    <rect x="568" y="301" width="248" height="7" rx="3.5" fill="#323636"/>
+    <rect class="bar" style="animation-delay: 0.59s" x="568" y="301" width="39.00" height="7" rx="3.5" fill="#4d6bfe"/>
+  </g>
+  <g>
+    <title>meta/muse-ember-1.1:free: 706,934,640 tokens</title>
+    <text class="mono meta" x="568" y="333" fill="#c9d1d9" font-size="11">meta/muse-ember-1.1:free</text>
+    <text class="mono meta" x="816" y="333" text-anchor="end" fill="#8b949e" font-size="11">706.93M</text>
+    <rect x="568" y="339" width="248" height="7" rx="3.5" fill="#323636"/>
+    <rect class="bar" style="animation-delay: 0.66s" x="568" y="339" width="34.68" height="7" rx="3.5" fill="#1d65c1"/>
+  </g>
+  <g>
+    <title>hy4-flash-free: 670,361,389 tokens</title>
+    <text class="mono meta" x="568" y="371" fill="#c9d1d9" font-size="11">hy4-flash-free</text>
+    <text class="mono meta" x="816" y="371" text-anchor="end" fill="#8b949e" font-size="11">670.36M</text>
+    <rect x="568" y="377" width="248" height="7" rx="3.5" fill="#323636"/>
+    <rect class="bar" style="animation-delay: 0.73s" x="568" y="377" width="32.89" height="7" rx="3.5" fill="#0bc8a0"/>
+  </g>
+  <g>
+    <title>step-5-preview: 466,258,308 tokens</title>
+    <text class="mono meta" x="568" y="409" fill="#c9d1d9" font-size="11">step-5-preview</text>
+    <text class="mono meta" x="816" y="409" text-anchor="end" fill="#8b949e" font-size="11">466.26M</text>
+    <rect x="568" y="415" width="248" height="7" rx="3.5" fill="#323636"/>
+    <rect class="bar" style="animation-delay: 0.80s" x="568" y="415" width="22.87" height="7" rx="3.5" fill="#00f5e7"/>
+  </g>
+  <g>
+    <title>glm-5.3-flash: 446,770,847 tokens</title>
+    <text class="mono meta" x="568" y="447" fill="#c9d1d9" font-size="11">glm-5.3-flash</text>
+    <text class="mono meta" x="816" y="447" text-anchor="end" fill="#8b949e" font-size="11">446.77M</text>
+    <rect x="568" y="453" width="248" height="7" rx="3.5" fill="#323636"/>
+    <rect class="bar" style="animation-delay: 0.87s" x="568" y="453" width="21.92" height="7" rx="3.5" fill="#4b2e83"/>
+  </g>
+  <g>
+    <title>其他: 5,054,963,702 tokens</title>
+    <text class="cjk meta" x="568" y="485" fill="#8b949e" font-size="11">其他</text>
+    <text class="mono meta" x="816" y="485" text-anchor="end" fill="#8b949e" font-size="11">5.05B</text>
+    <rect x="568" y="491" width="248" height="7" rx="3.5" fill="#323636"/>
+    <rect class="bar" style="animation-delay: 0.94s" x="568" y="491" width="248.00" height="7" rx="3.5" fill="#6e7681"/>
+  </g>
+  <text class="mono meta" x="420" y="540" text-anchor="middle" font-size="13" letter-spacing=".2"><tspan fill="#e6edf3">8,140,173,138 tokens</tspan><tspan fill="#8b949e"> · 35-day streak</tspan></text>
 </svg>

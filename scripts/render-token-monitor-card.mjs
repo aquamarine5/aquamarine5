@@ -1,6 +1,10 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
+import { createRequire } from 'node:module';
 import path from 'node:path';
+
+const require = createRequire(import.meta.url);
+const vendorPresentation = require('./vendor/vendorPresentation.js');
 
 const HUB_URL = (process.env.TOKEN_MONITOR_HUB_URL
   || 'https://token-monitor-hub.aquamarine5forever.workers.dev').replace(/\/+$/, '');
@@ -14,30 +18,66 @@ const FONTS = JSON.parse(await readFile(
   process.env.TOKEN_MONITOR_CARD_FONTS || new URL('./fonts.json', import.meta.url),
   'utf8',
 ));
+const VENDOR_OVERRIDES = JSON.parse(await readFile(
+  new URL('./vendor-colors.json', import.meta.url),
+  'utf8',
+));
 
 const WIDTH = 840;
-const HEIGHT = 292;
+const HEIGHT = 566;
+const TOP_N_MODELS = 5;
 
 const THEMES = {
   dark: {
     cardBg: '#262828',
     cardBorder: '#383b3b',
+    divider: '#353838',
     label: '#c9d1d9',
     muted: '#8b949e',
-    number: '#c9d1d9',
+    number: '#e6edf3',
     accent: '#79bdf2',
     glow: '#58a6ff',
+    flow: '#d6ebff',
+    track: '#323636',
+    otherBar: '#6e7681',
   },
   light: {
     cardBg: '#ffffff',
     cardBorder: '#d1d9e0',
+    divider: '#e5e8eb',
     label: '#1f2328',
     muted: '#6e7781',
-    number: '#3d444d',
+    number: '#1f2328',
     accent: '#2b8ae6',
     glow: '#54aeff',
+    flow: '#ffffff',
+    track: '#eef1f4',
+    otherBar: '#9aa3ad',
   },
 };
+
+// Mirrors Token Monitor's usageCharts.js modelColor(): vendor brand colour
+// (with the user's vendorColors overrides) first, hashed fallback otherwise.
+const MERGED_VENDOR_COLORS = {
+  ...vendorPresentation.vendorColors(),
+  ...VENDOR_OVERRIDES,
+};
+const FALLBACK_MODEL_COLORS = ['#6ab4f0', '#5fbf8a', '#a57df0', '#d97bc4', '#f0d66a', '#f06a7b'];
+const DARK_BRAND_REPLACEMENTS = { '#000000': '#7f8c9b', '#16191e': '#8f9ba8' };
+
+function modelColor(model, theme) {
+  const vendor = vendorPresentation.modelVendorFor(model);
+  const color = (vendor && MERGED_VENDOR_COLORS[vendor]) || null;
+  if (color) {
+    const key = String(color).toLowerCase();
+    if (theme === 'dark' && DARK_BRAND_REPLACEMENTS[key]) return DARK_BRAND_REPLACEMENTS[key];
+    return color;
+  }
+  const name = String(model || '').toLowerCase();
+  let hash = 0;
+  for (let i = 0; i < name.length; i += 1) hash = (hash * 31 + name.charCodeAt(i)) | 0;
+  return FALLBACK_MODEL_COLORS[Math.abs(hash) % FALLBACK_MODEL_COLORS.length];
+}
 
 function escapeXml(value) {
   return String(value ?? '')
@@ -56,7 +96,7 @@ function shanghaiToday() {
 function formatCompact(value) {
   const v = Number(value) || 0;
   if (v >= 1e9) return `${(v / 1e9).toFixed(2).replace(/\.?0+$/, '')}B`;
-  if (v >= 1e6) return `${(v / 1e6).toFixed(1).replace(/\.0$/, '')}M`;
+  if (v >= 1e6) return `${(v / 1e6).toFixed(2).replace(/\.?0+$/, '')}M`;
   if (v >= 1e3) return `${(v / 1e3).toFixed(1).replace(/\.0$/, '')}K`;
   return String(Math.round(v));
 }
@@ -70,6 +110,24 @@ function exactNumber(value) {
   const n = Number(value);
   if (!Number.isFinite(n) || n <= 0) return null;
   return Math.round(n).toLocaleString('en-US');
+}
+
+function shortModelLabel(id, max = 26) {
+  if (id.length <= max) return id;
+  const head = Math.ceil((max - 1) * 0.55);
+  const tail = max - 1 - head;
+  return `${id.slice(0, head)}…${id.slice(-tail)}`;
+}
+
+function buildModelRows(modelsDict, limit = TOP_N_MODELS) {
+  const entries = Object.entries(modelsDict || {})
+    .map(([id, tokens]) => ({ id, tokens: Math.max(0, Math.round(Number(tokens) || 0)) }))
+    .filter((row) => row.tokens > 0)
+    .sort((a, b) => b.tokens - a.tokens || a.id.localeCompare(b.id));
+  const top = entries.slice(0, limit).map((row) => ({ ...row, label: row.id, isOther: false }));
+  const rest = entries.slice(limit).reduce((sum, row) => sum + row.tokens, 0);
+  if (rest > 0) top.push({ id: '__other__', label: '其他', tokens: rest, isOther: true });
+  return top;
 }
 
 async function fetchJson(url, headers = {}) {
@@ -120,7 +178,20 @@ async function fetchFromHub() {
     }
   }
 
-  return { totalTokens, currentStreak: streak, daily, dates, peak: Math.max(...daily), source: 'hub' };
+  const periods = stats.periods;
+  return {
+    totalTokens,
+    currentStreak: streak,
+    daily,
+    dates,
+    peak: Math.max(...daily),
+    source: 'hub',
+    columns: [
+      { title: '今日 Token', total: periods.today?.totalTokens || 0, rows: buildModelRows(periods.today?.models) },
+      { title: '本月 Token', total: periods.month?.totalTokens || 0, rows: buildModelRows(periods.month?.models) },
+      { title: '总计 Token', total: totalTokens, rows: buildModelRows(periods.allTime?.models) },
+    ],
+  };
 }
 
 async function fetchFromLeaderboard() {
@@ -142,6 +213,11 @@ async function fetchFromLeaderboard() {
     dates,
     peak: Math.max(...daily),
     source: 'leaderboard',
+    columns: [
+      { title: '今日 Token', total: 0, rows: [] },
+      { title: '本月 Token', total: 0, rows: [] },
+      { title: '总计 Token', total: totals.tokens, rows: [] },
+    ],
   };
 }
 
@@ -191,10 +267,10 @@ function monotonePath(points) {
 }
 
 function buildTrendCurve(stats) {
-  const xStart = 26;
-  const xEnd = WIDTH - 26;
-  const baseline = 206;
-  const top = 72;
+  const xStart = 24;
+  const xEnd = WIDTH - 24;
+  const baseline = 188;
+  const top = 64;
   const values = stats.daily.length >= 2 ? stats.daily : [0, 0];
   const max = Math.max(...values, 1);
   const span = xEnd - xStart;
@@ -206,6 +282,52 @@ function buildTrendCurve(stats) {
   const areaPath = `${path}L${xEnd} ${baseline}L${xStart} ${baseline}Z`;
   const end = points[points.length - 1];
   return { path, areaPath, endX: end[0], endY: end[1], baseline, xStart, xEnd };
+}
+
+function renderColumns(stats, t, theme) {
+  const cols = Array.isArray(stats.columns) ? stats.columns : [];
+  const marginX = 24;
+  const gap = 24;
+  const colW = (WIDTH - marginX * 2 - gap * 2) / 3;
+  const headerY = 260;
+  const rowsStartY = 284;
+  const rowStep = 38;
+  const parts = [];
+
+  // Vertical column separators
+  for (let c = 1; c < 3; c += 1) {
+    const sepX = marginX + c * colW + (c - 0.5) * gap;
+    parts.push(`  <line x1="${sepX}" y1="246" x2="${sepX}" y2="506" stroke="${t.divider}"/>`);
+  }
+
+  cols.slice(0, 3).forEach((col, c) => {
+    const x = marginX + c * (colW + gap);
+    const right = x + colW;
+    parts.push(`  <text class="cjk meta" x="${x}" y="${headerY}" fill="${t.label}" font-size="13.5" font-weight="600">${escapeXml(col.title)}</text>`);
+    parts.push(`  <text class="mono meta" x="${right}" y="${headerY}" text-anchor="end" fill="${t.muted}" font-size="12">${escapeXml(formatCompact(col.total))}</text>`);
+
+    const rows = Array.isArray(col.rows) ? col.rows.slice(0, 6) : [];
+    if (!rows.length) {
+      parts.push(`  <text class="cjk meta" x="${x}" y="${rowsStartY + 18}" fill="${t.muted}" font-size="12">暂无模型明细</text>`);
+      return;
+    }
+    const maxTokens = Math.max(...rows.map((r) => r.tokens), 1);
+    rows.forEach((row, r) => {
+      const rowTop = rowsStartY + r * rowStep;
+      const barW = row.tokens > 0 ? Math.max(5, (row.tokens / maxTokens) * colW) : 0;
+      const color = row.isOther ? t.otherBar : modelColor(row.id, theme);
+      const label = shortModelLabel(row.label);
+      const delay = (0.35 + c * 0.12 + r * 0.07).toFixed(2);
+      parts.push(`  <g>`);
+      parts.push(`    <title>${escapeXml(row.label)}: ${row.tokens.toLocaleString('en-US')} tokens</title>`);
+      parts.push(`    <text class="${row.isOther ? 'cjk' : 'mono'} meta" x="${x}" y="${rowTop + 11}" fill="${row.isOther ? t.muted : t.label}" font-size="11">${escapeXml(label)}</text>`);
+      parts.push(`    <text class="mono meta" x="${right}" y="${rowTop + 11}" text-anchor="end" fill="${t.muted}" font-size="11">${escapeXml(formatCompact(row.tokens))}</text>`);
+      parts.push(`    <rect x="${x}" y="${rowTop + 17}" width="${colW}" height="7" rx="3.5" fill="${t.track}"/>`);
+      parts.push(`    <rect class="bar" style="animation-delay: ${delay}s" x="${x}" y="${rowTop + 17}" width="${barW.toFixed(2)}" height="7" rx="3.5" fill="${escapeXml(color)}"/>`);
+      parts.push(`  </g>`);
+    });
+  });
+  return parts.join('\n');
 }
 
 function renderSvg(stats, theme) {
@@ -223,19 +345,20 @@ function renderSvg(stats, theme) {
   const midDate = dates.length ? formatShortDate(dates[Math.floor(dates.length / 2)]) : '';
   const endDate = dates.length ? formatShortDate(dates[dates.length - 1]) : '';
   const name = escapeXml(CARD_NAME);
-  const alt = `Trend of the last 30 days for ${CARD_NAME}, peak ${peakText}, ${totalText}${streakText}.`;
+  const alt = `Trend of the last 30 days and model breakdowns for ${CARD_NAME}, peak ${peakText}, ${totalText}${streakText}.`;
+  const columnsSvg = renderColumns(stats, t, theme);
 
   return `<svg width="${WIDTH}" height="${HEIGHT}" viewBox="0 0 ${WIDTH} ${HEIGHT}" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
-  <title id="title">${name} Token Usage Trend</title>
+  <title id="title">${name} Token Usage</title>
   <desc id="desc">${escapeXml(alt)}</desc>
   <defs>
-    <linearGradient id="areaGrad" x1="0" y1="${curve.baseline - 140}" x2="0" y2="${curve.baseline}" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="${t.accent}" stop-opacity=".34"/>
-      <stop offset=".65" stop-color="${t.accent}" stop-opacity=".1"/>
+    <linearGradient id="areaGrad" x1="0" y1="${curve.baseline - 130}" x2="0" y2="${curve.baseline}" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="${t.accent}" stop-opacity=".32"/>
+      <stop offset=".65" stop-color="${t.accent}" stop-opacity=".09"/>
       <stop offset="1" stop-color="${t.accent}" stop-opacity="0"/>
     </linearGradient>
     <filter id="glow" x="-5%" y="-30%" width="110%" height="160%">
-      <feGaussianBlur stdDeviation="3.2"/>
+      <feGaussianBlur stdDeviation="3"/>
     </filter>
   </defs>
   <style>
@@ -243,27 +366,40 @@ ${FONTS.faces.map((f) => `    @font-face { font-family: '${f.family}'; font-styl
     .sans { font-family: ${FONTS.headline.family}; }
     .mono { font-family: ${FONTS.mono.family}; font-variant-numeric: tabular-nums; }
     .cjk { font-family: ${FONTS.headline.family}, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif; }
-    .line { stroke-dasharray: 1; stroke-dashoffset: 0; animation: draw 2.2s cubic-bezier(.4,0,.2,1) .2s both; }
-    .area { animation: fade 1.6s ease-out 1.1s both; }
-    .now { transform-box: fill-box; transform-origin: center; animation: fade .5s ease-out 2.2s both; }
+    .line { stroke-dasharray: 1; stroke-dashoffset: 0; animation: draw 1.8s cubic-bezier(.4,0,.2,1) .1s both; }
+    .area { animation: fade 1.4s ease-out .9s both; }
+    .now { animation: fade .4s ease-out 1.8s both; }
+    .pulse { transform-box: fill-box; transform-origin: center; animation: pulseRing 2.6s ease-out 2s infinite; }
+    .flow-glow { stroke-dasharray: .12 .88; stroke-dashoffset: 1; animation: flowMove 4.6s linear 1.9s infinite; }
+    .flow { stroke-dasharray: .1 .9; stroke-dashoffset: 1; animation: flowMove 4.6s linear 1.9s infinite; }
+    .bar { transform-box: fill-box; transform-origin: left center; animation: growBar .9s cubic-bezier(.2,.8,.2,1) both; }
     .meta { animation: fade .8s ease-out both; }
     @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
     @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes flowMove { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+    @keyframes pulseRing { 0% { transform: scale(1); opacity: .55; } 100% { transform: scale(3.8); opacity: 0; } }
+    @keyframes growBar { from { transform: scaleX(0); } to { transform: scaleX(1); } }
     @media (prefers-reduced-motion: reduce) {
-      .line, .area, .now, .meta { animation: none; }
+      .line, .area, .now, .bar, .meta { animation: none; }
+      .flow, .flow-glow, .pulse { display: none; }
     }
   </style>
   <rect x="0.5" y="0.5" width="${WIDTH - 1}" height="${HEIGHT - 1}" rx="14" fill="${t.cardBg}" stroke="${t.cardBorder}"/>
-  <text class="cjk meta" x="26" y="40" fill="${t.label}" font-size="16" font-weight="600">TOKEN 趋势</text>
-  <text class="mono meta" x="${WIDTH - 26}" y="40" text-anchor="end" font-size="13.5" fill="${t.muted}" letter-spacing=".2">峰值 <tspan fill="${t.number}">${escapeXml(peakText)}</tspan></text>
+  <text class="cjk meta" x="24" y="38" fill="${t.label}" font-size="16" font-weight="600">TOKEN 趋势</text>
+  <text class="mono meta" x="${WIDTH - 24}" y="38" text-anchor="end" font-size="12.5" fill="${t.muted}" letter-spacing=".2">峰值 <tspan fill="${t.number}">${escapeXml(peakText)}</tspan></text>
   <path class="area" d="${curve.areaPath}" fill="url(#areaGrad)"/>
-  <path class="line" pathLength="1" d="${curve.path}" stroke="${t.glow}" stroke-opacity=".35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+  <path class="line" pathLength="1" d="${curve.path}" stroke="${t.glow}" stroke-opacity=".32" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
   <path class="line" pathLength="1" d="${curve.path}" stroke="${t.accent}" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle class="now" cx="${curve.endX}" cy="${curve.endY}" r="3" fill="${t.accent}"/>
-  <text class="mono meta" x="${curve.xStart}" y="234" text-anchor="start" font-size="12.5" fill="${t.muted}">${escapeXml(startDate)}</text>
-  <text class="mono meta" x="${WIDTH / 2}" y="234" text-anchor="middle" font-size="12.5" fill="${t.muted}">${escapeXml(midDate)}</text>
-  <text class="mono meta" x="${curve.xEnd}" y="234" text-anchor="end" font-size="12.5" fill="${t.muted}">${escapeXml(endDate)}</text>
-  <text class="mono meta" x="${WIDTH / 2}" y="271" text-anchor="middle" font-size="13.5" letter-spacing=".2"><tspan fill="${t.number}">${escapeXml(totalText)}</tspan><tspan fill="${t.muted}">${escapeXml(streakText)}</tspan></text>
+  <path class="flow-glow" pathLength="1" d="${curve.path}" stroke="${t.glow}" stroke-opacity=".38" stroke-width="7" stroke-linecap="round"/>
+  <path class="flow" pathLength="1" d="${curve.path}" stroke="${t.flow}" stroke-width="2.8" stroke-linecap="round"/>
+  <circle class="pulse" cx="${curve.endX}" cy="${curve.endY}" r="4.5" fill="${t.accent}"/>
+  <circle class="now" cx="${curve.endX}" cy="${curve.endY}" r="3.2" fill="${t.accent}" stroke="${t.cardBg}" stroke-width="1.2"/>
+  <text class="mono meta" x="${curve.xStart}" y="214" text-anchor="start" font-size="12" fill="${t.muted}">${escapeXml(startDate)}</text>
+  <text class="mono meta" x="${WIDTH / 2}" y="214" text-anchor="middle" font-size="12" fill="${t.muted}">${escapeXml(midDate)}</text>
+  <text class="mono meta" x="${curve.xEnd}" y="214" text-anchor="end" font-size="12" fill="${t.muted}">${escapeXml(endDate)}</text>
+  <line x1="24" y1="230" x2="${WIDTH - 24}" y2="230" stroke="${t.divider}"/>
+${columnsSvg}
+  <text class="mono meta" x="${WIDTH / 2}" y="540" text-anchor="middle" font-size="13" letter-spacing=".2"><tspan fill="${t.number}">${escapeXml(totalText)}</tspan><tspan fill="${t.muted}">${escapeXml(streakText)}</tspan></text>
 </svg>
 `;
 }
@@ -282,7 +418,7 @@ async function main() {
       return;
     }
     console.warn(`Rendering fallback cards because stats fetch failed: ${error.message}`);
-    stats = { totalTokens: null, currentStreak: null, daily: [0, 0], dates: [], peak: 0 };
+    stats = { totalTokens: null, currentStreak: null, daily: [0, 0], dates: [], peak: 0, columns: [] };
   }
   for (const theme of ['dark', 'light']) {
     const file = path.join(OUTPUT_DIR, `token-monitor-${theme}.svg`);

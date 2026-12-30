@@ -3,7 +3,9 @@ name: Update Token Monitor Card
 on:
   workflow_dispatch:
   schedule:
-    - cron: '23 */6 * * *'
+    # UTC+8 (Asia/Shanghai) 08:00, 12:00, 15:00, 18:00, 21:00, 24:00
+    # => UTC 00:00, 04:00, 07:00, 10:00, 13:00, 16:00
+    - cron: '0 0,4,7,10,13,16 * * *'
 
 concurrency:
   group: update-token-monitor-card
