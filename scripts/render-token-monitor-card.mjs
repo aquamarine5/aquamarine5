@@ -16,22 +16,26 @@ const FONTS = JSON.parse(await readFile(
 ));
 
 const WIDTH = 840;
-const HEIGHT = 270;
+const HEIGHT = 292;
 
 const THEMES = {
   dark: {
-    headline: '#F0F6FC',
-    number: '#C9D1D9',
-    muted: '#8B949E',
-    accent: '#58A6FF',
-    pulse: '#A5D6FF',
+    cardBg: '#262828',
+    cardBorder: '#383b3b',
+    label: '#c9d1d9',
+    muted: '#8b949e',
+    number: '#c9d1d9',
+    accent: '#79bdf2',
+    glow: '#58a6ff',
   },
   light: {
-    headline: '#1F2328',
-    number: '#3D444D',
-    muted: '#6E7781',
-    accent: '#0969DA',
-    pulse: '#54AEFF',
+    cardBg: '#ffffff',
+    cardBorder: '#d1d9e0',
+    label: '#1f2328',
+    muted: '#6e7781',
+    number: '#3d444d',
+    accent: '#2b8ae6',
+    glow: '#54aeff',
   },
 };
 
@@ -47,6 +51,25 @@ function shanghaiToday() {
   return new Intl.DateTimeFormat('en-CA', {
     timeZone: 'Asia/Shanghai', year: 'numeric', month: '2-digit', day: '2-digit',
   }).format(new Date());
+}
+
+function formatCompact(value) {
+  const v = Number(value) || 0;
+  if (v >= 1e9) return `${(v / 1e9).toFixed(2).replace(/\.?0+$/, '')}B`;
+  if (v >= 1e6) return `${(v / 1e6).toFixed(1).replace(/\.0$/, '')}M`;
+  if (v >= 1e3) return `${(v / 1e3).toFixed(1).replace(/\.0$/, '')}K`;
+  return String(Math.round(v));
+}
+
+function formatShortDate(iso) {
+  const [, m, d] = iso.split('-');
+  return `${Number(m)}/${Number(d)}`;
+}
+
+function exactNumber(value) {
+  const n = Number(value);
+  if (!Number.isFinite(n) || n <= 0) return null;
+  return Math.round(n).toLocaleString('en-US');
 }
 
 async function fetchJson(url, headers = {}) {
@@ -79,16 +102,13 @@ async function fetchFromHub() {
 
   const today = shanghaiToday();
   const byDate = new Map((history?.dailyTotals || []).map((row) => [row.date, row.tokens]));
-  // Include today's live usage at the right end of the line.
   byDate.set(today, stats?.periods?.today?.totalTokens ?? byDate.get(today) ?? 0);
 
   const end = Date.parse(today);
-  const daily = Array.from({ length: 30 }, (_, i) => {
-    const date = new Date(end - (29 - i) * 86400000).toISOString().slice(0, 10);
-    return byDate.get(date) ?? 0;
-  });
+  const dates = Array.from({ length: 30 }, (_, i) =>
+    new Date(end - (29 - i) * 86400000).toISOString().slice(0, 10));
+  const daily = dates.map((date) => byDate.get(date) ?? 0);
 
-  // Streak over completed days (latest day present in dailyTotals), so it never drops to 0 at midnight.
   const completedDates = (history?.dailyTotals || []).map((row) => row.date).sort();
   const lastCompleted = completedDates[completedDates.length - 1];
   let streak = 0;
@@ -100,7 +120,7 @@ async function fetchFromHub() {
     }
   }
 
-  return { totalTokens, currentStreak: streak, daily, source: 'hub' };
+  return { totalTokens, currentStreak: streak, daily, dates, peak: Math.max(...daily), source: 'hub' };
 }
 
 async function fetchFromLeaderboard() {
@@ -112,11 +132,17 @@ async function fetchFromLeaderboard() {
   }
   const byDate = new Map(days.map((row) => [row[0], row[1]]));
   const end = Date.parse(today);
-  const daily = Array.from({ length: 30 }, (_, i) => {
-    const date = new Date(end - (29 - i) * 86400000).toISOString().slice(0, 10);
-    return byDate.get(date) ?? 0;
-  });
-  return { totalTokens: totals.tokens, currentStreak: streak.current, daily, source: 'leaderboard' };
+  const dates = Array.from({ length: 30 }, (_, i) =>
+    new Date(end - (29 - i) * 86400000).toISOString().slice(0, 10));
+  const daily = dates.map((date) => byDate.get(date) ?? 0);
+  return {
+    totalTokens: totals.tokens,
+    currentStreak: streak.current,
+    daily,
+    dates,
+    peak: Math.max(...daily),
+    source: 'leaderboard',
+  };
 }
 
 async function fetchStats() {
@@ -128,24 +154,17 @@ async function fetchStats() {
   }
 }
 
-function exactNumber(value) {
-  const n = Number(value);
-  if (!Number.isFinite(n) || n <= 0) return null;
-  return Math.round(n).toLocaleString('en-US');
-}
-
-// Monotone cubic (Fritsch–Carlson) so the curve never overshoots the baseline.
+// Monotone cubic (Fritsch–Carlson) on the raw series: no overshoot below the baseline,
+// and peaks/valleys follow actual daily values.
 function monotonePath(points) {
   const n = points.length;
   if (n === 0) return '';
   if (n === 1) return `M${points[0][0]} ${points[0][1]}`;
   const dx = [];
-  const dy = [];
   const slope = [];
   for (let i = 0; i < n - 1; i += 1) {
     dx.push(points[i + 1][0] - points[i][0]);
-    dy.push(points[i + 1][1] - points[i][1]);
-    slope.push(dy[i] / dx[i]);
+    slope.push((points[i + 1][1] - points[i][1]) / dx[i]);
   }
   const m = [slope[0]];
   for (let i = 1; i < n - 1; i += 1) {
@@ -171,41 +190,22 @@ function monotonePath(points) {
   return d;
 }
 
-// 1-2-1 centred moving average: keeps the month's shape, drops day-to-day jitter
-function smoothSeries(values) {
-  return values.map((v, i) => {
-    const prev = values[i - 1] ?? v;
-    const next = values[i + 1] ?? v;
-    return (prev + 2 * v + next) / 4;
-  });
-}
-
-// The line is a timeline: it flows in from the left and stops at today's dot.
-function buildHairline(daily) {
-  const baseline = 168;
-  const lineStart = 190;
-  const lineEnd = WIDTH - 190;
-  const dataStart = lineStart + 56;
-  const amplitude = 19;
-
-  if (daily.length < 2) {
-    return { path: `M${lineStart} ${baseline}H${lineEnd}`, endX: lineEnd, endY: baseline };
-  }
-
-  const series = smoothSeries(daily);
-  const max = Math.max(...series);
-  const span = lineEnd - dataStart;
-  const points = [
-    [lineStart, baseline],
-    [dataStart - 22, baseline],
-  ];
-  series.forEach((tokens, i) => {
-    const x = dataStart + (span * i) / (series.length - 1);
-    const v = max > 0 ? (tokens / max) ** 0.75 : 0;
-    points.push([x, baseline - v * amplitude]);
-  });
-  const last = points[points.length - 1];
-  return { path: monotonePath(points), endX: last[0], endY: last[1] };
+function buildTrendCurve(stats) {
+  const xStart = 26;
+  const xEnd = WIDTH - 26;
+  const baseline = 206;
+  const top = 72;
+  const values = stats.daily.length >= 2 ? stats.daily : [0, 0];
+  const max = Math.max(...values, 1);
+  const span = xEnd - xStart;
+  const points = values.map((tokens, i) => [
+    xStart + (span * i) / (values.length - 1),
+    baseline - (tokens / max) * (baseline - top),
+  ]);
+  const path = monotonePath(points);
+  const areaPath = `${path}L${xEnd} ${baseline}L${xStart} ${baseline}Z`;
+  const end = points[points.length - 1];
+  return { path, areaPath, endX: end[0], endY: end[1], baseline, xStart, xEnd };
 }
 
 function renderSvg(stats, theme) {
@@ -216,57 +216,54 @@ function renderSvg(stats, theme) {
   const streakText = Number.isFinite(streak) && streak > 0
     ? ` · ${Math.round(streak)}-day streak`
     : '';
-  const line = buildHairline(stats.daily);
+  const curve = buildTrendCurve(stats);
+  const peakText = stats.peak > 0 ? formatCompact(stats.peak) : '—';
+  const dates = stats.dates || [];
+  const startDate = dates.length ? formatShortDate(dates[0]) : '';
+  const midDate = dates.length ? formatShortDate(dates[Math.floor(dates.length / 2)]) : '';
+  const endDate = dates.length ? formatShortDate(dates[dates.length - 1]) : '';
   const name = escapeXml(CARD_NAME);
-  const alt = `Hello, I am ${CARD_NAME}. ${totalText}${streakText}, live from Token Monitor.`;
+  const alt = `Trend of the last 30 days for ${CARD_NAME}, peak ${peakText}, ${totalText}${streakText}.`;
 
   return `<svg width="${WIDTH}" height="${HEIGHT}" viewBox="0 0 ${WIDTH} ${HEIGHT}" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
-  <title id="title">Hello, I am ${name}</title>
+  <title id="title">${name} Token Usage Trend</title>
   <desc id="desc">${escapeXml(alt)}</desc>
   <defs>
-    <linearGradient id="rule" x1="190" y1="0" x2="${WIDTH - 190}" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="${t.accent}" stop-opacity="0"/>
-      <stop offset=".16" stop-color="${t.accent}" stop-opacity=".55"/>
-      <stop offset=".5" stop-color="${t.accent}"/>
-      <stop offset="1" stop-color="${t.accent}"/>
+    <linearGradient id="areaGrad" x1="0" y1="${curve.baseline - 140}" x2="0" y2="${curve.baseline}" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="${t.accent}" stop-opacity=".34"/>
+      <stop offset=".65" stop-color="${t.accent}" stop-opacity=".1"/>
+      <stop offset="1" stop-color="${t.accent}" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="pulseGrad" x1="190" y1="0" x2="${WIDTH - 190}" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="${t.pulse}" stop-opacity="0"/>
-      <stop offset=".16" stop-color="${t.pulse}" stop-opacity=".6"/>
-      <stop offset=".5" stop-color="${t.pulse}"/>
-      <stop offset="1" stop-color="${t.pulse}"/>
-    </linearGradient>
-    <filter id="soften" x="-5%" y="-300%" width="110%" height="700%">
-      <feGaussianBlur stdDeviation=".6"/>
+    <filter id="glow" x="-5%" y="-30%" width="110%" height="160%">
+      <feGaussianBlur stdDeviation="3.2"/>
     </filter>
   </defs>
   <style>
 ${FONTS.faces.map((f) => `    @font-face { font-family: '${f.family}'; font-style: ${f.style}; font-weight: ${f.weight}; src: url(data:font/woff2;base64,${f.b64}) format('woff2'); }`).join('\n')}
-    .headline { font-family: ${FONTS.headline.family}; }
-    .counter { font-family: ${FONTS.mono.family}; font-variant-numeric: tabular-nums; }
-    .headline { animation: rise .9s cubic-bezier(.2,.6,.2,1) both; }
-    .hairline { stroke-dasharray: 1 2; animation: draw 2.4s cubic-bezier(.45,0,.2,1) .4s both; }
-    .pulse { animation: comet 9s linear 4s infinite; }
-    .now { transform-box: fill-box; transform-origin: center; animation: fade .7s ease-out 2.5s both, beat 9s ease-in-out 4s infinite; }
-    .counter { animation: fade .8s ease-out 1.5s both; }
-    @keyframes rise { from { opacity: 0; transform: translateY(7px); } to { opacity: 1; transform: none; } }
-    @keyframes draw { from { stroke-dashoffset: 1.35; } to { stroke-dashoffset: 0; } }
+    .sans { font-family: ${FONTS.headline.family}; }
+    .mono { font-family: ${FONTS.mono.family}; font-variant-numeric: tabular-nums; }
+    .cjk { font-family: ${FONTS.headline.family}, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif; }
+    .line { stroke-dasharray: 1; stroke-dashoffset: 0; animation: draw 2.2s cubic-bezier(.4,0,.2,1) .2s both; }
+    .area { animation: fade 1.6s ease-out 1.1s both; }
+    .now { transform-box: fill-box; transform-origin: center; animation: fade .5s ease-out 2.2s both; }
+    .meta { animation: fade .8s ease-out both; }
+    @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
     @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
-    @keyframes comet {
-      0% { stroke-dashoffset: .2; animation-timing-function: cubic-bezier(.5,.05,.55,.95); }
-      26% { stroke-dashoffset: -.93; animation-timing-function: linear; }
-      30%, 100% { stroke-dashoffset: -1.14; }
-    }
-    @keyframes beat { 0%, 26% { transform: none; } 31% { transform: scale(1.5); } 43%, 100% { transform: none; } }
     @media (prefers-reduced-motion: reduce) {
-      .headline, .hairline, .pulse, .now, .counter { animation: none; }
+      .line, .area, .now, .meta { animation: none; }
     }
   </style>
-  <text class="headline" x="${WIDTH / 2}" y="102" text-anchor="middle" fill="${t.headline}" font-size="${FONTS.headline.size}" font-weight="${FONTS.headline.weight}" letter-spacing="${FONTS.headline.tracking}">Hello, I am <tspan font-style="italic">${name}</tspan></text>
-  <path class="hairline" pathLength="1" d="${line.path}" stroke="url(#rule)" stroke-width="1.5"/>
-  <path class="pulse" pathLength="1" d="${line.path}" stroke="url(#pulseGrad)" stroke-width="1.8" stroke-dasharray=".07 1.35" stroke-dashoffset=".2" filter="url(#soften)" opacity=".85"/>
-  <circle class="now" cx="${line.endX}" cy="${line.endY}" r="2.4" fill="${t.accent}"/>
-  <text class="counter" x="${WIDTH / 2}" y="219" text-anchor="middle" font-size="${FONTS.mono.size}" letter-spacing="${FONTS.mono.tracking}"><tspan fill="${t.number}">${escapeXml(totalText)}</tspan><tspan fill="${t.muted}">${escapeXml(streakText)}</tspan></text>
+  <rect x="0.5" y="0.5" width="${WIDTH - 1}" height="${HEIGHT - 1}" rx="14" fill="${t.cardBg}" stroke="${t.cardBorder}"/>
+  <text class="cjk meta" x="26" y="40" fill="${t.label}" font-size="16" font-weight="600">趋势</text>
+  <text class="mono meta" x="${WIDTH - 26}" y="40" text-anchor="end" font-size="13.5" fill="${t.muted}" letter-spacing=".2">峰值 <tspan fill="${t.number}">${escapeXml(peakText)}</tspan></text>
+  <path class="area" d="${curve.areaPath}" fill="url(#areaGrad)"/>
+  <path class="line" pathLength="1" d="${curve.path}" stroke="${t.glow}" stroke-opacity=".35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+  <path class="line" pathLength="1" d="${curve.path}" stroke="${t.accent}" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="now" cx="${curve.endX}" cy="${curve.endY}" r="3" fill="${t.accent}"/>
+  <text class="mono meta" x="${curve.xStart}" y="234" text-anchor="start" font-size="12.5" fill="${t.muted}">${escapeXml(startDate)}</text>
+  <text class="mono meta" x="${WIDTH / 2}" y="234" text-anchor="middle" font-size="12.5" fill="${t.muted}">${escapeXml(midDate)}</text>
+  <text class="mono meta" x="${curve.xEnd}" y="234" text-anchor="end" font-size="12.5" fill="${t.muted}">${escapeXml(endDate)}</text>
+  <text class="mono meta" x="${WIDTH / 2}" y="271" text-anchor="middle" font-size="13.5" letter-spacing=".2"><tspan fill="${t.number}">${escapeXml(totalText)}</tspan><tspan fill="${t.muted}">${escapeXml(streakText)}</tspan></text>
 </svg>
 `;
 }
@@ -285,12 +282,12 @@ async function main() {
       return;
     }
     console.warn(`Rendering fallback cards because stats fetch failed: ${error.message}`);
-    stats = { totalTokens: null, currentStreak: null, daily: [] };
+    stats = { totalTokens: null, currentStreak: null, daily: [0, 0], dates: [], peak: 0 };
   }
   for (const theme of ['dark', 'light']) {
     const file = path.join(OUTPUT_DIR, `token-monitor-${theme}.svg`);
     await writeFile(file, renderSvg(stats, theme), 'utf8');
-    console.log(`Rendered ${file} (source=${stats.source || 'fallback'}, total=${stats.totalTokens}, streak=${stats.currentStreak})`);
+    console.log(`Rendered ${file} (source=${stats.source || 'fallback'}, total=${stats.totalTokens}, peak=${stats.peak}, streak=${stats.currentStreak})`);
   }
 }
 
