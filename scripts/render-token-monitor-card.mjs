@@ -5,6 +5,7 @@ import path from 'node:path';
 
 const require = createRequire(import.meta.url);
 const vendorPresentation = require('./vendor/vendorPresentation.js');
+const modelAliases = require('./vendor/modelAliases.js');
 
 const HUB_URL = (process.env.TOKEN_MONITOR_HUB_URL
   || 'https://token-monitor-hub.aquamarine5forever.workers.dev').replace(/\/+$/, '');
@@ -20,6 +21,10 @@ const FONTS = JSON.parse(await readFile(
 ));
 const VENDOR_OVERRIDES = JSON.parse(await readFile(
   new URL('./vendor-colors.json', import.meta.url),
+  'utf8',
+));
+const ALIAS_CONFIG = JSON.parse(await readFile(
+  new URL('./model-aliases.json', import.meta.url),
   'utf8',
 ));
 
@@ -119,6 +124,44 @@ function shortModelLabel(id, max = 26) {
   return `${id.slice(0, head)}…${id.slice(-tail)}`;
 }
 
+// Mirrors modelAliasPresentation.js: explicit aliases + automatic grouping
+// (the user's modelAliasGrouping) are resolved over the observed model IDs,
+// then model maps are folded so aliased variants merge into one bar.
+function collectModelIds(stats) {
+  const ids = new Set();
+  const addMap = (m) => { for (const k of Object.keys(m || {})) ids.add(k); };
+  const visitPeriod = (p) => {
+    if (!p || typeof p !== 'object') return;
+    addMap(p.models);
+    addMap(p.modelCosts);
+    for (const cm of Object.values(p.clientModels || {})) addMap(cm);
+  };
+  for (const p of Object.values(stats?.periods || {})) visitPeriod(p);
+  for (const k of ['today', 'month', 'allTime']) visitPeriod(stats?.[k]);
+  for (const d of Array.isArray(stats?.devices) ? stats.devices : []) {
+    for (const p of Object.values(d?.periods || {})) visitPeriod(p);
+  }
+  return [...ids];
+}
+
+function createAliasResolver(stats) {
+  const grouping = modelAliases.normalizeModelAliasGrouping(ALIAS_CONFIG.grouping);
+  return modelAliases.createModelAliasResolver(
+    ALIAS_CONFIG.aliases || {},
+    grouping === 'off' ? [] : collectModelIds(stats),
+    grouping,
+  );
+}
+
+function foldModelMap(models, resolve) {
+  const out = {};
+  for (const [model, tokens] of Object.entries(models || {})) {
+    const key = resolve(model);
+    out[key] = (out[key] || 0) + (Number(tokens) || 0);
+  }
+  return out;
+}
+
 function buildModelRows(modelsDict, limit = TOP_N_MODELS) {
   const entries = Object.entries(modelsDict || {})
     .map(([id, tokens]) => ({ id, tokens: Math.max(0, Math.round(Number(tokens) || 0)) }))
@@ -179,6 +222,7 @@ async function fetchFromHub() {
   }
 
   const periods = stats.periods;
+  const resolveModel = createAliasResolver(stats);
   return {
     totalTokens,
     currentStreak: streak,
@@ -187,9 +231,9 @@ async function fetchFromHub() {
     peak: Math.max(...daily),
     source: 'hub',
     columns: [
-      { title: '今日 Token', total: periods.today?.totalTokens || 0, rows: buildModelRows(periods.today?.models) },
-      { title: '本月 Token', total: periods.month?.totalTokens || 0, rows: buildModelRows(periods.month?.models) },
-      { title: '总计 Token', total: totalTokens, rows: buildModelRows(periods.allTime?.models) },
+      { title: '今日 Token', total: periods.today?.totalTokens || 0, rows: buildModelRows(foldModelMap(periods.today?.models, resolveModel)) },
+      { title: '本月 Token', total: periods.month?.totalTokens || 0, rows: buildModelRows(foldModelMap(periods.month?.models, resolveModel)) },
+      { title: '总计 Token', total: totalTokens, rows: buildModelRows(foldModelMap(periods.allTime?.models, resolveModel)) },
     ],
   };
 }

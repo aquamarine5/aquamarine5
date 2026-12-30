@@ -1,0 +1,30 @@
+{
+  "aliases": {
+    "auto": "longcat-2.5",
+    "catpaw-moon-model": "minimax-m4",
+    "catpaw-moon-model-107": "longcat-2.5",
+    "cline-free/minimax-m3.1-flash": "minimax-m3.1-flash",
+    "cline-free/nemotron-3.5-super-vl": "nemotron-3.5-super-vl",
+    "deepseek-v4-flash-free": "deepseek-v4-flash",
+    "deepseek-v4.1-flash": "deepseek-v4.1-flash-1214",
+    "deepseek/deepseek-v4.1-flash": "deepseek-v4.1-flash",
+    "hy4-flash-free": "hy4-flash",
+    "hy4-free": "hy4",
+    "hy4flash-free": "hy4-flash",
+    "hy4free": "hy4",
+    "meta/muse-ember-1.1:free": "muse-ember-1.1",
+    "mimo-v2.6-flash-free": "mimo-v2.6-flash",
+    "minimax-m3.1-flash-free": "minimax-m3.1-flash",
+    "muse-ember-1.1-free": "muse-ember-1.1",
+    "nvidia/nemotron-3.5-super-vl:free": "nemotron-3.5-super-vl",
+    "space-bunny": "space-bunny-alpha",
+    "space-bunny-free": "space-bunny-alpha",
+    "step-5-preview-free": "step-5-preview",
+    "deepseek_4_1_flash_1017_w8a8_clone-1.0.0": "deepseek-v4.1-flash-1017",
+    "deepseek v4.1 flash 1017 (deveco)": "deepseek-v4.1-flash-1017",
+    "deepseek-v4.1-flash-free": "deepseek-v4.1-flash-1214",
+    "hy4-flash-dev": "hy4.1-flash",
+    "hy4.1-flash-free": "hy4.1-flash"
+  },
+  "grouping": "prefix"
+}
