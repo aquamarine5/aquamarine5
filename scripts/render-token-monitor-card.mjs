@@ -254,7 +254,7 @@ ${FONTS.faces.map((f) => `    @font-face { font-family: '${f.family}'; font-styl
     }
   </style>
   <rect x="0.5" y="0.5" width="${WIDTH - 1}" height="${HEIGHT - 1}" rx="14" fill="${t.cardBg}" stroke="${t.cardBorder}"/>
-  <text class="cjk meta" x="26" y="40" fill="${t.label}" font-size="16" font-weight="600">趋势</text>
+  <text class="cjk meta" x="26" y="40" fill="${t.label}" font-size="16" font-weight="600">TOKEN 趋势</text>
   <text class="mono meta" x="${WIDTH - 26}" y="40" text-anchor="end" font-size="13.5" fill="${t.muted}" letter-spacing=".2">峰值 <tspan fill="${t.number}">${escapeXml(peakText)}</tspan></text>
   <path class="area" d="${curve.areaPath}" fill="url(#areaGrad)"/>
   <path class="line" pathLength="1" d="${curve.path}" stroke="${t.glow}" stroke-opacity=".35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
