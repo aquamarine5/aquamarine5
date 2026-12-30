@@ -21,6 +21,7 @@ jobs:
           SHOW_SHORT_INFO: "False"
           SHOW_TIMEZONE: "False"
           SHOW_LANGUAGE: "True"
+          SHOW_AI_CODING: "False"
           SHOW_PROFILE_VIEWS: "False"
           IGNORED_REPOS: "MyUnityProject"
           SHOW_LANGUAGE_PER_REPO: "False"
