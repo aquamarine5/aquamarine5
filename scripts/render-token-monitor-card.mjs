@@ -144,13 +144,12 @@ function collectModelIds(stats) {
   return [...ids];
 }
 
-function createAliasResolver(stats) {
+function createAliasResolver(stats, extraModels) {
   const grouping = modelAliases.normalizeModelAliasGrouping(ALIAS_CONFIG.grouping);
-  return modelAliases.createModelAliasResolver(
-    ALIAS_CONFIG.aliases || {},
-    grouping === 'off' ? [] : collectModelIds(stats),
-    grouping,
-  );
+  const ids = grouping === 'off'
+    ? []
+    : [...new Set([...collectModelIds(stats), ...Object.keys(extraModels || {})])];
+  return modelAliases.createModelAliasResolver(ALIAS_CONFIG.aliases || {}, ids, grouping);
 }
 
 function foldModelMap(models, resolve) {
@@ -222,7 +221,24 @@ async function fetchFromHub() {
   }
 
   const periods = stats.periods;
-  const resolveModel = createAliasResolver(stats);
+  // Last-30-days model breakdown over the exact same rolling window as the
+  // trend curve (`dates`): completed days come from daily perModel buckets and
+  // today uses live real-time models, mirroring byDate.set(today, ...) above.
+  const dailyByDate = new Map((history?.daily || []).map((row) => [row.date, row]));
+  const rollingModelsRaw = {};
+  for (const date of dates) {
+    if (date === today) continue;
+    for (const [model, bucket] of Object.entries(dailyByDate.get(date)?.perModel || {})) {
+      const value = typeof bucket === 'number' ? bucket : bucket?.tokens;
+      rollingModelsRaw[model] = (rollingModelsRaw[model] || 0) + (Number(value) || 0);
+    }
+  }
+  for (const [model, tokens] of Object.entries(periods.today?.models || {})) {
+    rollingModelsRaw[model] = (rollingModelsRaw[model] || 0) + (Number(tokens) || 0);
+  }
+  const rolling30Total = daily.reduce((sum, value) => sum + (Number(value) || 0), 0);
+  const resolveModel = createAliasResolver(stats, rollingModelsRaw);
+
   return {
     totalTokens,
     currentStreak: streak,
@@ -232,7 +248,7 @@ async function fetchFromHub() {
     source: 'hub',
     columns: [
       { title: '今日 Token', total: periods.today?.totalTokens || 0, rows: buildModelRows(foldModelMap(periods.today?.models, resolveModel)) },
-      { title: '本月 Token', total: periods.month?.totalTokens || 0, rows: buildModelRows(foldModelMap(periods.month?.models, resolveModel)) },
+      { title: '近30天 Token', total: rolling30Total, rows: buildModelRows(foldModelMap(rollingModelsRaw, resolveModel)) },
       { title: '总计 Token', total: totalTokens, rows: buildModelRows(foldModelMap(periods.allTime?.models, resolveModel)) },
     ],
   };
@@ -429,7 +445,7 @@ ${FONTS.faces.map((f) => `    @font-face { font-family: '${f.family}'; font-styl
     }
   </style>
   <rect x="0.5" y="0.5" width="${WIDTH - 1}" height="${HEIGHT - 1}" rx="14" fill="${t.cardBg}" stroke="${t.cardBorder}"/>
-  <text class="cjk meta" x="24" y="38" fill="${t.label}" font-size="16" font-weight="600">TOKEN 趋势</text>
+  <text class="cjk meta" x="24" y="38" fill="${t.label}" font-size="16" font-weight="600">TOKEN 趋势<tspan fill="${t.muted}" font-size="12" font-weight="400" dx="8">最近 30 天</tspan></text>
   <text class="mono meta" x="${WIDTH - 24}" y="38" text-anchor="end" font-size="12.5" fill="${t.muted}" letter-spacing=".2">峰值 <tspan fill="${t.number}">${escapeXml(peakText)}</tspan></text>
   <path class="area" d="${curve.areaPath}" fill="url(#areaGrad)"/>
   <path class="line" pathLength="1" d="${curve.path}" stroke="${t.glow}" stroke-opacity=".32" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
