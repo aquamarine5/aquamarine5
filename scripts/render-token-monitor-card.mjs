@@ -225,6 +225,12 @@ async function fetchFromHub() {
   // trend curve (`dates`): completed days come from daily perModel buckets and
   // today uses live real-time models, mirroring byDate.set(today, ...) above.
   const dailyByDate = new Map((history?.daily || []).map((row) => [row.date, row]));
+  const yesterday = new Date(Date.parse(today) - 86400000).toISOString().slice(0, 10);
+  const yesterdayModelsRaw = {};
+  for (const [model, bucket] of Object.entries(dailyByDate.get(yesterday)?.perModel || {})) {
+    const value = typeof bucket === 'number' ? bucket : bucket?.tokens;
+    yesterdayModelsRaw[model] = (yesterdayModelsRaw[model] || 0) + (Number(value) || 0);
+  }
   const rollingModelsRaw = {};
   for (const date of dates) {
     if (date === today) continue;
@@ -247,7 +253,7 @@ async function fetchFromHub() {
     peak: Math.max(...daily),
     source: 'hub',
     columns: [
-      { title: '今日 Token', total: periods.today?.totalTokens || 0, rows: buildModelRows(foldModelMap(periods.today?.models, resolveModel)) },
+      { title: '昨天 Token', total: byDate.get(yesterday) ?? 0, rows: buildModelRows(foldModelMap(yesterdayModelsRaw, resolveModel)) },
       { title: '近30天 Token', total: rolling30Total, rows: buildModelRows(foldModelMap(rollingModelsRaw, resolveModel)) },
       { title: '总计 Token', total: totalTokens, rows: buildModelRows(foldModelMap(periods.allTime?.models, resolveModel)) },
     ],
