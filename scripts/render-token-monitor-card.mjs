@@ -23,10 +23,6 @@ const VENDOR_OVERRIDES = JSON.parse(await readFile(
   new URL('./vendor-colors.json', import.meta.url),
   'utf8',
 ));
-const ALIAS_CONFIG = JSON.parse(await readFile(
-  new URL('./model-aliases.json', import.meta.url),
-  'utf8',
-));
 
 const WIDTH = 840;
 const HEIGHT = 566;
@@ -144,12 +140,12 @@ function collectModelIds(stats) {
   return [...ids];
 }
 
-function createAliasResolver(stats, extraModels) {
-  const grouping = modelAliases.normalizeModelAliasGrouping(ALIAS_CONFIG.grouping);
+function createAliasResolver(stats, extraModels, aliasConfig) {
+  const grouping = modelAliases.normalizeModelAliasGrouping(aliasConfig?.grouping);
   const ids = grouping === 'off'
     ? []
     : [...new Set([...collectModelIds(stats), ...Object.keys(extraModels || {})])];
-  return modelAliases.createModelAliasResolver(ALIAS_CONFIG.aliases || {}, ids, grouping);
+  return modelAliases.createModelAliasResolver(aliasConfig?.aliases || {}, ids, grouping);
 }
 
 function foldModelMap(models, resolve) {
@@ -187,12 +183,35 @@ async function fetchJson(url, headers = {}) {
   }
 }
 
+// Shared model aliases live in the Token Monitor Hub settings sync, so the
+// card always follows whatever the app last synced instead of a committed copy.
+async function fetchAliasConfig(auth) {
+  try {
+    const doc = await fetchJson(`${HUB_URL}/api/sync/settings/modelAliases`, auth);
+    const value = doc?.value && typeof doc.value === 'object' ? doc.value : null;
+    const aliases = value?.modelAliases;
+    if (!aliases || typeof aliases !== 'object' || Array.isArray(aliases)) {
+      throw new Error('Invalid modelAliases payload from Hub');
+    }
+    const config = {
+      aliases: modelAliases.normalizeModelAliases(aliases),
+      grouping: modelAliases.normalizeModelAliasGrouping(value.modelAliasGrouping),
+    };
+    console.log(`Loaded ${Object.keys(config.aliases).length} model aliases from Hub (revision=${doc.revision ?? 'unknown'}, grouping=${config.grouping})`);
+    return config;
+  } catch (error) {
+    console.warn(`Hub model aliases fetch failed (${error.message}); rendering without explicit aliases.`);
+    return { aliases: {}, grouping: 'off' };
+  }
+}
+
 async function fetchFromHub() {
   if (!HUB_SECRET) throw new Error('TOKEN_MONITOR_HUB_SECRET is not set');
   const auth = { authorization: `Bearer ${HUB_SECRET}` };
-  const [stats, history] = await Promise.all([
+  const [stats, history, aliasConfig] = await Promise.all([
     fetchJson(`${HUB_URL}/api/stats`, auth),
     fetchJson(`${HUB_URL}/api/history`, auth),
+    fetchAliasConfig(auth),
   ]);
 
   const totalTokens = stats?.periods?.allTime?.totalTokens;
@@ -243,7 +262,7 @@ async function fetchFromHub() {
     rollingModelsRaw[model] = (rollingModelsRaw[model] || 0) + (Number(tokens) || 0);
   }
   const rolling30Total = daily.reduce((sum, value) => sum + (Number(value) || 0), 0);
-  const resolveModel = createAliasResolver(stats, rollingModelsRaw);
+  const resolveModel = createAliasResolver(stats, rollingModelsRaw, aliasConfig);
 
   return {
     totalTokens,

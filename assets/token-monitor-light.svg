@@ -1,6 +1,6 @@
 <svg width="840" height="566" viewBox="0 0 840 566" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
   <title id="title">aquamarine5 Token Usage</title>
-  <desc id="desc">Trend of the last 30 days and model breakdowns for aquamarine5, peak 237.14M, 8,338,841,756 tokens · 36-day streak.</desc>
+  <desc id="desc">Trend of the last 30 days and model breakdowns for aquamarine5, peak 272.39M, 8,445,898,479 tokens · 36-day streak.</desc>
   <defs>
     <linearGradient id="areaGrad" x1="0" y1="58" x2="0" y2="188" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#2b8ae6" stop-opacity=".32"/>
@@ -40,312 +40,312 @@
   </style>
   <rect x="0.5" y="0.5" width="839" height="565" rx="14" fill="#ffffff" stroke="#d1d9e0"/>
   <text class="cjk meta" x="24" y="38" fill="#1f2328" font-size="16" font-weight="600">TOKEN 趋势<tspan fill="#6e7781" font-size="12" font-weight="400" dx="8">最近 30 天</tspan></text>
-  <text class="mono meta" x="816" y="38" text-anchor="end" font-size="12.5" fill="#6e7781" letter-spacing=".2">峰值 <tspan fill="#1f2328">237.14M</tspan></text>
-  <path class="area" d="M24 85.78C33.1 116.66 42.21 173.27 51.31 178.43C60.41 183.58 69.52 186.87 78.62 186.87C87.72 186.87 96.83 160.11 105.93 156.81C115.03 153.51 124.14 154.23 133.24 150.89C142.34 147.55 151.45 118.44 160.55 118.44C169.66 118.44 178.76 168.55 187.86 168.55C196.97 168.55 206.07 147.73 215.17 147.73C224.28 147.73 233.38 162.16 242.48 162.16C251.59 162.16 260.69 109.61 269.79 109.61C278.9 109.61 288 139.34 297.1 142.56C306.21 145.78 315.31 148.23 324.41 148.23C333.52 148.23 342.62 137.48 351.72 128.88C360.83 120.27 369.93 90.1 379.03 90.1C388.14 90.1 397.24 117.24 406.34 117.24C415.45 117.24 424.55 71.99 433.66 71.99C442.76 71.99 451.86 83.51 460.97 93.5C470.07 103.49 479.17 142.81 488.28 142.81C497.38 142.81 506.48 128.79 515.59 124.52C524.69 120.26 533.79 120 542.9 114.69C552 109.38 561.1 77.62 570.21 72.78C579.31 67.94 588.41 64 597.52 64C606.62 64 615.72 157.22 624.83 157.22C633.93 157.22 643.03 139.97 652.14 139.97C661.24 139.97 670.34 149.66 679.45 149.66C688.55 149.66 697.66 97.13 706.76 97.13C715.86 97.13 724.97 131.66 734.07 135.27C743.17 138.89 752.28 141.6 761.38 141.6C770.48 141.6 779.59 83.48 788.69 83.48C797.79 83.48 806.9 145.55 816 176.58L816 188L24 188Z" fill="url(#areaGrad)"/>
-  <path class="line" pathLength="1" d="M24 85.78C33.1 116.66 42.21 173.27 51.31 178.43C60.41 183.58 69.52 186.87 78.62 186.87C87.72 186.87 96.83 160.11 105.93 156.81C115.03 153.51 124.14 154.23 133.24 150.89C142.34 147.55 151.45 118.44 160.55 118.44C169.66 118.44 178.76 168.55 187.86 168.55C196.97 168.55 206.07 147.73 215.17 147.73C224.28 147.73 233.38 162.16 242.48 162.16C251.59 162.16 260.69 109.61 269.79 109.61C278.9 109.61 288 139.34 297.1 142.56C306.21 145.78 315.31 148.23 324.41 148.23C333.52 148.23 342.62 137.48 351.72 128.88C360.83 120.27 369.93 90.1 379.03 90.1C388.14 90.1 397.24 117.24 406.34 117.24C415.45 117.24 424.55 71.99 433.66 71.99C442.76 71.99 451.86 83.51 460.97 93.5C470.07 103.49 479.17 142.81 488.28 142.81C497.38 142.81 506.48 128.79 515.59 124.52C524.69 120.26 533.79 120 542.9 114.69C552 109.38 561.1 77.62 570.21 72.78C579.31 67.94 588.41 64 597.52 64C606.62 64 615.72 157.22 624.83 157.22C633.93 157.22 643.03 139.97 652.14 139.97C661.24 139.97 670.34 149.66 679.45 149.66C688.55 149.66 697.66 97.13 706.76 97.13C715.86 97.13 724.97 131.66 734.07 135.27C743.17 138.89 752.28 141.6 761.38 141.6C770.48 141.6 779.59 83.48 788.69 83.48C797.79 83.48 806.9 145.55 816 176.58" stroke="#54aeff" stroke-opacity=".32" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
-  <path class="line" pathLength="1" d="M24 85.78C33.1 116.66 42.21 173.27 51.31 178.43C60.41 183.58 69.52 186.87 78.62 186.87C87.72 186.87 96.83 160.11 105.93 156.81C115.03 153.51 124.14 154.23 133.24 150.89C142.34 147.55 151.45 118.44 160.55 118.44C169.66 118.44 178.76 168.55 187.86 168.55C196.97 168.55 206.07 147.73 215.17 147.73C224.28 147.73 233.38 162.16 242.48 162.16C251.59 162.16 260.69 109.61 269.79 109.61C278.9 109.61 288 139.34 297.1 142.56C306.21 145.78 315.31 148.23 324.41 148.23C333.52 148.23 342.62 137.48 351.72 128.88C360.83 120.27 369.93 90.1 379.03 90.1C388.14 90.1 397.24 117.24 406.34 117.24C415.45 117.24 424.55 71.99 433.66 71.99C442.76 71.99 451.86 83.51 460.97 93.5C470.07 103.49 479.17 142.81 488.28 142.81C497.38 142.81 506.48 128.79 515.59 124.52C524.69 120.26 533.79 120 542.9 114.69C552 109.38 561.1 77.62 570.21 72.78C579.31 67.94 588.41 64 597.52 64C606.62 64 615.72 157.22 624.83 157.22C633.93 157.22 643.03 139.97 652.14 139.97C661.24 139.97 670.34 149.66 679.45 149.66C688.55 149.66 697.66 97.13 706.76 97.13C715.86 97.13 724.97 131.66 734.07 135.27C743.17 138.89 752.28 141.6 761.38 141.6C770.48 141.6 779.59 83.48 788.69 83.48C797.79 83.48 806.9 145.55 816 176.58" stroke="#2b8ae6" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-  <path class="flow-glow" pathLength="1" d="M24 85.78C33.1 116.66 42.21 173.27 51.31 178.43C60.41 183.58 69.52 186.87 78.62 186.87C87.72 186.87 96.83 160.11 105.93 156.81C115.03 153.51 124.14 154.23 133.24 150.89C142.34 147.55 151.45 118.44 160.55 118.44C169.66 118.44 178.76 168.55 187.86 168.55C196.97 168.55 206.07 147.73 215.17 147.73C224.28 147.73 233.38 162.16 242.48 162.16C251.59 162.16 260.69 109.61 269.79 109.61C278.9 109.61 288 139.34 297.1 142.56C306.21 145.78 315.31 148.23 324.41 148.23C333.52 148.23 342.62 137.48 351.72 128.88C360.83 120.27 369.93 90.1 379.03 90.1C388.14 90.1 397.24 117.24 406.34 117.24C415.45 117.24 424.55 71.99 433.66 71.99C442.76 71.99 451.86 83.51 460.97 93.5C470.07 103.49 479.17 142.81 488.28 142.81C497.38 142.81 506.48 128.79 515.59 124.52C524.69 120.26 533.79 120 542.9 114.69C552 109.38 561.1 77.62 570.21 72.78C579.31 67.94 588.41 64 597.52 64C606.62 64 615.72 157.22 624.83 157.22C633.93 157.22 643.03 139.97 652.14 139.97C661.24 139.97 670.34 149.66 679.45 149.66C688.55 149.66 697.66 97.13 706.76 97.13C715.86 97.13 724.97 131.66 734.07 135.27C743.17 138.89 752.28 141.6 761.38 141.6C770.48 141.6 779.59 83.48 788.69 83.48C797.79 83.48 806.9 145.55 816 176.58" stroke="#54aeff" stroke-opacity=".38" stroke-width="7" stroke-linecap="round"/>
-  <path class="flow" pathLength="1" d="M24 85.78C33.1 116.66 42.21 173.27 51.31 178.43C60.41 183.58 69.52 186.87 78.62 186.87C87.72 186.87 96.83 160.11 105.93 156.81C115.03 153.51 124.14 154.23 133.24 150.89C142.34 147.55 151.45 118.44 160.55 118.44C169.66 118.44 178.76 168.55 187.86 168.55C196.97 168.55 206.07 147.73 215.17 147.73C224.28 147.73 233.38 162.16 242.48 162.16C251.59 162.16 260.69 109.61 269.79 109.61C278.9 109.61 288 139.34 297.1 142.56C306.21 145.78 315.31 148.23 324.41 148.23C333.52 148.23 342.62 137.48 351.72 128.88C360.83 120.27 369.93 90.1 379.03 90.1C388.14 90.1 397.24 117.24 406.34 117.24C415.45 117.24 424.55 71.99 433.66 71.99C442.76 71.99 451.86 83.51 460.97 93.5C470.07 103.49 479.17 142.81 488.28 142.81C497.38 142.81 506.48 128.79 515.59 124.52C524.69 120.26 533.79 120 542.9 114.69C552 109.38 561.1 77.62 570.21 72.78C579.31 67.94 588.41 64 597.52 64C606.62 64 615.72 157.22 624.83 157.22C633.93 157.22 643.03 139.97 652.14 139.97C661.24 139.97 670.34 149.66 679.45 149.66C688.55 149.66 697.66 97.13 706.76 97.13C715.86 97.13 724.97 131.66 734.07 135.27C743.17 138.89 752.28 141.6 761.38 141.6C770.48 141.6 779.59 83.48 788.69 83.48C797.79 83.48 806.9 145.55 816 176.58" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round"/>
-  <circle class="pulse" cx="816" cy="176.57849147985763" r="4.5" fill="#2b8ae6"/>
-  <circle class="now" cx="816" cy="176.57849147985763" r="3.2" fill="#2b8ae6" stroke="#ffffff" stroke-width="1.2"/>
+  <text class="mono meta" x="816" y="38" text-anchor="end" font-size="12.5" fill="#6e7781" letter-spacing=".2">峰值 <tspan fill="#1f2328">272.39M</tspan></text>
+  <path class="area" d="M24 99.01C33.1 125.89 42.21 175.17 51.31 179.66C60.41 184.16 69.52 187.01 78.62 187.01C87.72 187.01 96.83 163.72 105.93 160.85C115.03 157.97 124.14 158.6 133.24 155.69C142.34 152.78 151.45 127.44 160.55 127.44C169.66 127.44 178.76 171.07 187.86 171.07C196.97 171.07 206.07 152.94 215.17 152.94C224.28 152.94 233.38 164.09 242.48 164.09C251.59 164.09 260.69 119.51 269.79 119.51C278.9 119.51 288 143.73 297.1 147.13C306.21 150.52 315.31 153.37 324.41 153.37C333.52 153.37 342.62 141.43 351.72 130.93C360.83 120.43 369.93 78.06 379.03 78.06C388.14 78.06 397.24 119.49 406.34 119.49C415.45 119.49 424.55 82.08 433.66 82.08C442.76 82.08 451.86 92.07 460.97 101.14C470.07 110.21 479.17 148.66 488.28 148.66C497.38 148.66 506.48 127.14 515.59 126.01C524.69 124.88 533.79 125.36 542.9 124.18C552 123 561.1 73.07 570.21 69.81C579.31 66.55 588.41 64.45 597.52 64.45C606.62 64.45 615.72 161.2 624.83 161.2C633.93 161.2 643.03 146.18 652.14 146.18C661.24 146.18 670.34 154.62 679.45 154.62C688.55 154.62 697.66 108.89 706.76 108.89C715.86 108.89 724.97 140.74 734.07 142.1C743.17 143.46 752.28 144.27 761.38 144.27C770.48 144.27 779.59 64 788.69 64C797.79 64 806.9 107.55 816 129.32L816 188L24 188Z" fill="url(#areaGrad)"/>
+  <path class="line" pathLength="1" d="M24 99.01C33.1 125.89 42.21 175.17 51.31 179.66C60.41 184.16 69.52 187.01 78.62 187.01C87.72 187.01 96.83 163.72 105.93 160.85C115.03 157.97 124.14 158.6 133.24 155.69C142.34 152.78 151.45 127.44 160.55 127.44C169.66 127.44 178.76 171.07 187.86 171.07C196.97 171.07 206.07 152.94 215.17 152.94C224.28 152.94 233.38 164.09 242.48 164.09C251.59 164.09 260.69 119.51 269.79 119.51C278.9 119.51 288 143.73 297.1 147.13C306.21 150.52 315.31 153.37 324.41 153.37C333.52 153.37 342.62 141.43 351.72 130.93C360.83 120.43 369.93 78.06 379.03 78.06C388.14 78.06 397.24 119.49 406.34 119.49C415.45 119.49 424.55 82.08 433.66 82.08C442.76 82.08 451.86 92.07 460.97 101.14C470.07 110.21 479.17 148.66 488.28 148.66C497.38 148.66 506.48 127.14 515.59 126.01C524.69 124.88 533.79 125.36 542.9 124.18C552 123 561.1 73.07 570.21 69.81C579.31 66.55 588.41 64.45 597.52 64.45C606.62 64.45 615.72 161.2 624.83 161.2C633.93 161.2 643.03 146.18 652.14 146.18C661.24 146.18 670.34 154.62 679.45 154.62C688.55 154.62 697.66 108.89 706.76 108.89C715.86 108.89 724.97 140.74 734.07 142.1C743.17 143.46 752.28 144.27 761.38 144.27C770.48 144.27 779.59 64 788.69 64C797.79 64 806.9 107.55 816 129.32" stroke="#54aeff" stroke-opacity=".32" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+  <path class="line" pathLength="1" d="M24 99.01C33.1 125.89 42.21 175.17 51.31 179.66C60.41 184.16 69.52 187.01 78.62 187.01C87.72 187.01 96.83 163.72 105.93 160.85C115.03 157.97 124.14 158.6 133.24 155.69C142.34 152.78 151.45 127.44 160.55 127.44C169.66 127.44 178.76 171.07 187.86 171.07C196.97 171.07 206.07 152.94 215.17 152.94C224.28 152.94 233.38 164.09 242.48 164.09C251.59 164.09 260.69 119.51 269.79 119.51C278.9 119.51 288 143.73 297.1 147.13C306.21 150.52 315.31 153.37 324.41 153.37C333.52 153.37 342.62 141.43 351.72 130.93C360.83 120.43 369.93 78.06 379.03 78.06C388.14 78.06 397.24 119.49 406.34 119.49C415.45 119.49 424.55 82.08 433.66 82.08C442.76 82.08 451.86 92.07 460.97 101.14C470.07 110.21 479.17 148.66 488.28 148.66C497.38 148.66 506.48 127.14 515.59 126.01C524.69 124.88 533.79 125.36 542.9 124.18C552 123 561.1 73.07 570.21 69.81C579.31 66.55 588.41 64.45 597.52 64.45C606.62 64.45 615.72 161.2 624.83 161.2C633.93 161.2 643.03 146.18 652.14 146.18C661.24 146.18 670.34 154.62 679.45 154.62C688.55 154.62 697.66 108.89 706.76 108.89C715.86 108.89 724.97 140.74 734.07 142.1C743.17 143.46 752.28 144.27 761.38 144.27C770.48 144.27 779.59 64 788.69 64C797.79 64 806.9 107.55 816 129.32" stroke="#2b8ae6" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="flow-glow" pathLength="1" d="M24 99.01C33.1 125.89 42.21 175.17 51.31 179.66C60.41 184.16 69.52 187.01 78.62 187.01C87.72 187.01 96.83 163.72 105.93 160.85C115.03 157.97 124.14 158.6 133.24 155.69C142.34 152.78 151.45 127.44 160.55 127.44C169.66 127.44 178.76 171.07 187.86 171.07C196.97 171.07 206.07 152.94 215.17 152.94C224.28 152.94 233.38 164.09 242.48 164.09C251.59 164.09 260.69 119.51 269.79 119.51C278.9 119.51 288 143.73 297.1 147.13C306.21 150.52 315.31 153.37 324.41 153.37C333.52 153.37 342.62 141.43 351.72 130.93C360.83 120.43 369.93 78.06 379.03 78.06C388.14 78.06 397.24 119.49 406.34 119.49C415.45 119.49 424.55 82.08 433.66 82.08C442.76 82.08 451.86 92.07 460.97 101.14C470.07 110.21 479.17 148.66 488.28 148.66C497.38 148.66 506.48 127.14 515.59 126.01C524.69 124.88 533.79 125.36 542.9 124.18C552 123 561.1 73.07 570.21 69.81C579.31 66.55 588.41 64.45 597.52 64.45C606.62 64.45 615.72 161.2 624.83 161.2C633.93 161.2 643.03 146.18 652.14 146.18C661.24 146.18 670.34 154.62 679.45 154.62C688.55 154.62 697.66 108.89 706.76 108.89C715.86 108.89 724.97 140.74 734.07 142.1C743.17 143.46 752.28 144.27 761.38 144.27C770.48 144.27 779.59 64 788.69 64C797.79 64 806.9 107.55 816 129.32" stroke="#54aeff" stroke-opacity=".38" stroke-width="7" stroke-linecap="round"/>
+  <path class="flow" pathLength="1" d="M24 99.01C33.1 125.89 42.21 175.17 51.31 179.66C60.41 184.16 69.52 187.01 78.62 187.01C87.72 187.01 96.83 163.72 105.93 160.85C115.03 157.97 124.14 158.6 133.24 155.69C142.34 152.78 151.45 127.44 160.55 127.44C169.66 127.44 178.76 171.07 187.86 171.07C196.97 171.07 206.07 152.94 215.17 152.94C224.28 152.94 233.38 164.09 242.48 164.09C251.59 164.09 260.69 119.51 269.79 119.51C278.9 119.51 288 143.73 297.1 147.13C306.21 150.52 315.31 153.37 324.41 153.37C333.52 153.37 342.62 141.43 351.72 130.93C360.83 120.43 369.93 78.06 379.03 78.06C388.14 78.06 397.24 119.49 406.34 119.49C415.45 119.49 424.55 82.08 433.66 82.08C442.76 82.08 451.86 92.07 460.97 101.14C470.07 110.21 479.17 148.66 488.28 148.66C497.38 148.66 506.48 127.14 515.59 126.01C524.69 124.88 533.79 125.36 542.9 124.18C552 123 561.1 73.07 570.21 69.81C579.31 66.55 588.41 64.45 597.52 64.45C606.62 64.45 615.72 161.2 624.83 161.2C633.93 161.2 643.03 146.18 652.14 146.18C661.24 146.18 670.34 154.62 679.45 154.62C688.55 154.62 697.66 108.89 706.76 108.89C715.86 108.89 724.97 140.74 734.07 142.1C743.17 143.46 752.28 144.27 761.38 144.27C770.48 144.27 779.59 64 788.69 64C797.79 64 806.9 107.55 816 129.32" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round"/>
+  <circle class="pulse" cx="816" cy="129.32042346975095" r="4.5" fill="#2b8ae6"/>
+  <circle class="now" cx="816" cy="129.32042346975095" r="3.2" fill="#2b8ae6" stroke="#ffffff" stroke-width="1.2"/>
   <g class="day-hover">
     <rect x="20.00" y="44" width="17.66" height="180" fill="#ffffff" fill-opacity="0"/>
     <g class="day-detail">
       <line x1="24.00" y1="46" x2="24.00" y2="188" stroke="#2b8ae6" stroke-opacity=".45" stroke-dasharray="3 3"/>
-      <circle cx="24.00" cy="85.78" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
-      <rect x="12.00" y="99.78" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
-      <text class="mono" x="25.00" y="119.78" font-size="11.5" fill="#6e7781">2026-12-02</text>
-      <text class="mono" x="25.00" y="138.78" font-size="13" font-weight="600" fill="#1f2328">195,487,198<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
+      <circle cx="24.00" cy="99.01" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
+      <rect x="12.00" y="113.01" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
+      <text class="mono" x="25.00" y="133.01" font-size="11.5" fill="#6e7781">2026-12-02</text>
+      <text class="mono" x="25.00" y="152.01" font-size="13" font-weight="600" fill="#1f2328">195,487,198<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
     </g>
   </g>
   <g class="day-hover">
     <rect x="37.66" y="44" width="27.31" height="180" fill="#ffffff" fill-opacity="0"/>
     <g class="day-detail">
       <line x1="51.31" y1="46" x2="51.31" y2="188" stroke="#2b8ae6" stroke-opacity=".45" stroke-dasharray="3 3"/>
-      <circle cx="51.31" cy="178.43" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
-      <rect x="12.00" y="114.43" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
-      <text class="mono" x="25.00" y="134.43" font-size="11.5" fill="#6e7781">2026-12-03</text>
-      <text class="mono" x="25.00" y="153.43" font-size="13" font-weight="600" fill="#1f2328">18,310,328<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
+      <circle cx="51.31" cy="179.66" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
+      <rect x="12.00" y="115.66" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
+      <text class="mono" x="25.00" y="135.66" font-size="11.5" fill="#6e7781">2026-12-03</text>
+      <text class="mono" x="25.00" y="154.66" font-size="13" font-weight="600" fill="#1f2328">18,310,328<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
     </g>
   </g>
   <g class="day-hover">
     <rect x="64.97" y="44" width="27.31" height="180" fill="#ffffff" fill-opacity="0"/>
     <g class="day-detail">
       <line x1="78.62" y1="46" x2="78.62" y2="188" stroke="#2b8ae6" stroke-opacity=".45" stroke-dasharray="3 3"/>
-      <circle cx="78.62" cy="186.87" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
-      <rect x="12.00" y="122.87" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
-      <text class="mono" x="25.00" y="142.87" font-size="11.5" fill="#6e7781">2026-12-04</text>
-      <text class="mono" x="25.00" y="161.87" font-size="13" font-weight="600" fill="#1f2328">2,164,146<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
+      <circle cx="78.62" cy="187.01" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
+      <rect x="12.00" y="123.01" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
+      <text class="mono" x="25.00" y="143.01" font-size="11.5" fill="#6e7781">2026-12-04</text>
+      <text class="mono" x="25.00" y="162.01" font-size="13" font-weight="600" fill="#1f2328">2,164,146<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
     </g>
   </g>
   <g class="day-hover">
     <rect x="92.28" y="44" width="27.31" height="180" fill="#ffffff" fill-opacity="0"/>
     <g class="day-detail">
       <line x1="105.93" y1="46" x2="105.93" y2="188" stroke="#2b8ae6" stroke-opacity=".45" stroke-dasharray="3 3"/>
-      <circle cx="105.93" cy="156.81" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
-      <rect x="17.93" y="92.81" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
-      <text class="mono" x="30.93" y="112.81" font-size="11.5" fill="#6e7781">2026-12-05</text>
-      <text class="mono" x="30.93" y="131.81" font-size="13" font-weight="600" fill="#1f2328">59,648,372<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
+      <circle cx="105.93" cy="160.85" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
+      <rect x="17.93" y="96.85" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
+      <text class="mono" x="30.93" y="116.85" font-size="11.5" fill="#6e7781">2026-12-05</text>
+      <text class="mono" x="30.93" y="135.85" font-size="13" font-weight="600" fill="#1f2328">59,648,372<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
     </g>
   </g>
   <g class="day-hover">
     <rect x="119.59" y="44" width="27.31" height="180" fill="#ffffff" fill-opacity="0"/>
     <g class="day-detail">
       <line x1="133.24" y1="46" x2="133.24" y2="188" stroke="#2b8ae6" stroke-opacity=".45" stroke-dasharray="3 3"/>
-      <circle cx="133.24" cy="150.89" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
-      <rect x="45.24" y="86.89" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
-      <text class="mono" x="58.24" y="106.89" font-size="11.5" fill="#6e7781">2026-12-06</text>
-      <text class="mono" x="58.24" y="125.89" font-size="13" font-weight="600" fill="#1f2328">70,971,996<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
+      <circle cx="133.24" cy="155.69" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
+      <rect x="45.24" y="91.69" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
+      <text class="mono" x="58.24" y="111.69" font-size="11.5" fill="#6e7781">2026-12-06</text>
+      <text class="mono" x="58.24" y="130.69" font-size="13" font-weight="600" fill="#1f2328">70,971,996<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
     </g>
   </g>
   <g class="day-hover">
     <rect x="146.90" y="44" width="27.31" height="180" fill="#ffffff" fill-opacity="0"/>
     <g class="day-detail">
       <line x1="160.55" y1="46" x2="160.55" y2="188" stroke="#2b8ae6" stroke-opacity=".45" stroke-dasharray="3 3"/>
-      <circle cx="160.55" cy="118.44" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
-      <rect x="72.55" y="54.44" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
-      <text class="mono" x="85.55" y="74.44" font-size="11.5" fill="#6e7781">2026-12-07</text>
-      <text class="mono" x="85.55" y="93.44" font-size="13" font-weight="600" fill="#1f2328">133,028,503<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
+      <circle cx="160.55" cy="127.44" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
+      <rect x="72.55" y="63.44" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
+      <text class="mono" x="85.55" y="83.44" font-size="11.5" fill="#6e7781">2026-12-07</text>
+      <text class="mono" x="85.55" y="102.44" font-size="13" font-weight="600" fill="#1f2328">133,028,503<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
     </g>
   </g>
   <g class="day-hover">
     <rect x="174.21" y="44" width="27.31" height="180" fill="#ffffff" fill-opacity="0"/>
     <g class="day-detail">
       <line x1="187.86" y1="46" x2="187.86" y2="188" stroke="#2b8ae6" stroke-opacity=".45" stroke-dasharray="3 3"/>
-      <circle cx="187.86" cy="168.55" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
-      <rect x="99.86" y="104.55" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
-      <text class="mono" x="112.86" y="124.55" font-size="11.5" fill="#6e7781">2026-12-08</text>
-      <text class="mono" x="112.86" y="143.55" font-size="13" font-weight="600" fill="#1f2328">37,197,423<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
+      <circle cx="187.86" cy="171.07" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
+      <rect x="99.86" y="107.07" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
+      <text class="mono" x="112.86" y="127.07" font-size="11.5" fill="#6e7781">2026-12-08</text>
+      <text class="mono" x="112.86" y="146.07" font-size="13" font-weight="600" fill="#1f2328">37,197,423<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
     </g>
   </g>
   <g class="day-hover">
     <rect x="201.52" y="44" width="27.31" height="180" fill="#ffffff" fill-opacity="0"/>
     <g class="day-detail">
       <line x1="215.17" y1="46" x2="215.17" y2="188" stroke="#2b8ae6" stroke-opacity=".45" stroke-dasharray="3 3"/>
-      <circle cx="215.17" cy="147.73" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
-      <rect x="127.17" y="83.73" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
-      <text class="mono" x="140.17" y="103.73" font-size="11.5" fill="#6e7781">2026-12-09</text>
-      <text class="mono" x="140.17" y="122.73" font-size="13" font-weight="600" fill="#1f2328">77,017,157<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
+      <circle cx="215.17" cy="152.94" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
+      <rect x="127.17" y="88.94" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
+      <text class="mono" x="140.17" y="108.94" font-size="11.5" fill="#6e7781">2026-12-09</text>
+      <text class="mono" x="140.17" y="127.94" font-size="13" font-weight="600" fill="#1f2328">77,017,157<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
     </g>
   </g>
   <g class="day-hover">
     <rect x="228.83" y="44" width="27.31" height="180" fill="#ffffff" fill-opacity="0"/>
     <g class="day-detail">
       <line x1="242.48" y1="46" x2="242.48" y2="188" stroke="#2b8ae6" stroke-opacity=".45" stroke-dasharray="3 3"/>
-      <circle cx="242.48" cy="162.16" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
-      <rect x="154.48" y="98.16" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
-      <text class="mono" x="167.48" y="118.16" font-size="11.5" fill="#6e7781">2026-12-10</text>
-      <text class="mono" x="167.48" y="137.16" font-size="13" font-weight="600" fill="#1f2328">49,419,895<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
+      <circle cx="242.48" cy="164.09" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
+      <rect x="154.48" y="100.09" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
+      <text class="mono" x="167.48" y="120.09" font-size="11.5" fill="#6e7781">2026-12-10</text>
+      <text class="mono" x="167.48" y="139.09" font-size="13" font-weight="600" fill="#1f2328">52,524,314<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
     </g>
   </g>
   <g class="day-hover">
     <rect x="256.14" y="44" width="27.31" height="180" fill="#ffffff" fill-opacity="0"/>
     <g class="day-detail">
       <line x1="269.79" y1="46" x2="269.79" y2="188" stroke="#2b8ae6" stroke-opacity=".45" stroke-dasharray="3 3"/>
-      <circle cx="269.79" cy="109.61" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
-      <rect x="181.79" y="123.61" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
-      <text class="mono" x="194.79" y="143.61" font-size="11.5" fill="#6e7781">2026-12-11</text>
-      <text class="mono" x="194.79" y="162.61" font-size="13" font-weight="600" fill="#1f2328">149,917,907<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
+      <circle cx="269.79" cy="119.51" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
+      <rect x="181.79" y="55.51" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
+      <text class="mono" x="194.79" y="75.51" font-size="11.5" fill="#6e7781">2026-12-11</text>
+      <text class="mono" x="194.79" y="94.51" font-size="13" font-weight="600" fill="#1f2328">150,448,330<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
     </g>
   </g>
   <g class="day-hover">
     <rect x="283.45" y="44" width="27.31" height="180" fill="#ffffff" fill-opacity="0"/>
     <g class="day-detail">
       <line x1="297.10" y1="46" x2="297.10" y2="188" stroke="#2b8ae6" stroke-opacity=".45" stroke-dasharray="3 3"/>
-      <circle cx="297.10" cy="142.56" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
-      <rect x="209.10" y="78.56" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
-      <text class="mono" x="222.10" y="98.56" font-size="11.5" fill="#6e7781">2026-12-12</text>
-      <text class="mono" x="222.10" y="117.56" font-size="13" font-weight="600" fill="#1f2328">86,900,835<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
+      <circle cx="297.10" cy="147.13" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
+      <rect x="209.10" y="83.13" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
+      <text class="mono" x="222.10" y="103.13" font-size="11.5" fill="#6e7781">2026-12-12</text>
+      <text class="mono" x="222.10" y="122.13" font-size="13" font-weight="600" fill="#1f2328">89,788,341<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
     </g>
   </g>
   <g class="day-hover">
     <rect x="310.76" y="44" width="27.31" height="180" fill="#ffffff" fill-opacity="0"/>
     <g class="day-detail">
       <line x1="324.41" y1="46" x2="324.41" y2="188" stroke="#2b8ae6" stroke-opacity=".45" stroke-dasharray="3 3"/>
-      <circle cx="324.41" cy="148.23" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
-      <rect x="236.41" y="84.23" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
-      <text class="mono" x="249.41" y="104.23" font-size="11.5" fill="#6e7781">2026-12-13</text>
-      <text class="mono" x="249.41" y="123.23" font-size="13" font-weight="600" fill="#1f2328">76,061,713<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
+      <circle cx="324.41" cy="153.37" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
+      <rect x="236.41" y="89.37" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
+      <text class="mono" x="249.41" y="109.37" font-size="11.5" fill="#6e7781">2026-12-13</text>
+      <text class="mono" x="249.41" y="128.37" font-size="13" font-weight="600" fill="#1f2328">76,061,713<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
     </g>
   </g>
   <g class="day-hover">
     <rect x="338.07" y="44" width="27.31" height="180" fill="#ffffff" fill-opacity="0"/>
     <g class="day-detail">
       <line x1="351.72" y1="46" x2="351.72" y2="188" stroke="#2b8ae6" stroke-opacity=".45" stroke-dasharray="3 3"/>
-      <circle cx="351.72" cy="128.88" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
-      <rect x="263.72" y="64.88" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
-      <text class="mono" x="276.72" y="84.88" font-size="11.5" fill="#6e7781">2026-12-14</text>
-      <text class="mono" x="276.72" y="103.88" font-size="13" font-weight="600" fill="#1f2328">113,063,953<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
+      <circle cx="351.72" cy="130.93" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
+      <rect x="263.72" y="66.93" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
+      <text class="mono" x="276.72" y="86.93" font-size="11.5" fill="#6e7781">2026-12-14</text>
+      <text class="mono" x="276.72" y="105.93" font-size="13" font-weight="600" fill="#1f2328">125,364,109<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
     </g>
   </g>
   <g class="day-hover">
     <rect x="365.38" y="44" width="27.31" height="180" fill="#ffffff" fill-opacity="0"/>
     <g class="day-detail">
       <line x1="379.03" y1="46" x2="379.03" y2="188" stroke="#2b8ae6" stroke-opacity=".45" stroke-dasharray="3 3"/>
-      <circle cx="379.03" cy="90.10" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
-      <rect x="291.03" y="104.10" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
-      <text class="mono" x="304.03" y="124.10" font-size="11.5" fill="#6e7781">2026-12-15</text>
-      <text class="mono" x="304.03" y="143.10" font-size="13" font-weight="600" fill="#1f2328">187,218,216<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
+      <circle cx="379.03" cy="78.06" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
+      <rect x="291.03" y="92.06" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
+      <text class="mono" x="304.03" y="112.06" font-size="11.5" fill="#6e7781">2026-12-15</text>
+      <text class="mono" x="304.03" y="131.06" font-size="13" font-weight="600" fill="#1f2328">241,495,488<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
     </g>
   </g>
   <g class="day-hover">
     <rect x="392.69" y="44" width="27.31" height="180" fill="#ffffff" fill-opacity="0"/>
     <g class="day-detail">
       <line x1="406.34" y1="46" x2="406.34" y2="188" stroke="#2b8ae6" stroke-opacity=".45" stroke-dasharray="3 3"/>
-      <circle cx="406.34" cy="117.24" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
-      <rect x="318.34" y="53.24" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
-      <text class="mono" x="331.34" y="73.24" font-size="11.5" fill="#6e7781">2026-12-16</text>
-      <text class="mono" x="331.34" y="92.24" font-size="13" font-weight="600" fill="#1f2328">135,327,798<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
+      <circle cx="406.34" cy="119.49" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
+      <rect x="318.34" y="55.49" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
+      <text class="mono" x="331.34" y="75.49" font-size="11.5" fill="#6e7781">2026-12-16</text>
+      <text class="mono" x="331.34" y="94.49" font-size="13" font-weight="600" fill="#1f2328">150,491,330<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
     </g>
   </g>
   <g class="day-hover">
     <rect x="420.00" y="44" width="27.31" height="180" fill="#ffffff" fill-opacity="0"/>
     <g class="day-detail">
       <line x1="433.66" y1="46" x2="433.66" y2="188" stroke="#2b8ae6" stroke-opacity=".45" stroke-dasharray="3 3"/>
-      <circle cx="433.66" cy="71.99" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
-      <rect x="345.66" y="85.99" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
-      <text class="mono" x="358.66" y="105.99" font-size="11.5" fill="#6e7781">2026-12-17</text>
-      <text class="mono" x="358.66" y="124.99" font-size="13" font-weight="600" fill="#1f2328">221,870,155<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
+      <circle cx="433.66" cy="82.08" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
+      <rect x="345.66" y="96.08" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
+      <text class="mono" x="358.66" y="116.08" font-size="11.5" fill="#6e7781">2026-12-17</text>
+      <text class="mono" x="358.66" y="135.08" font-size="13" font-weight="600" fill="#1f2328">232,673,894<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
     </g>
   </g>
   <g class="day-hover">
     <rect x="447.31" y="44" width="27.31" height="180" fill="#ffffff" fill-opacity="0"/>
     <g class="day-detail">
       <line x1="460.97" y1="46" x2="460.97" y2="188" stroke="#2b8ae6" stroke-opacity=".45" stroke-dasharray="3 3"/>
-      <circle cx="460.97" cy="93.50" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
-      <rect x="372.97" y="107.50" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
-      <text class="mono" x="385.97" y="127.50" font-size="11.5" fill="#6e7781">2026-12-18</text>
-      <text class="mono" x="385.97" y="146.50" font-size="13" font-weight="600" fill="#1f2328">180,723,365<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
+      <circle cx="460.97" cy="101.14" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
+      <rect x="372.97" y="115.14" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
+      <text class="mono" x="385.97" y="135.14" font-size="11.5" fill="#6e7781">2026-12-18</text>
+      <text class="mono" x="385.97" y="154.14" font-size="13" font-weight="600" fill="#1f2328">190,798,317<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
     </g>
   </g>
   <g class="day-hover">
     <rect x="474.62" y="44" width="27.31" height="180" fill="#ffffff" fill-opacity="0"/>
     <g class="day-detail">
       <line x1="488.28" y1="46" x2="488.28" y2="188" stroke="#2b8ae6" stroke-opacity=".45" stroke-dasharray="3 3"/>
-      <circle cx="488.28" cy="142.81" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
-      <rect x="400.28" y="78.81" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
-      <text class="mono" x="413.28" y="98.81" font-size="11.5" fill="#6e7781">2026-12-19</text>
-      <text class="mono" x="413.28" y="117.81" font-size="13" font-weight="600" fill="#1f2328">86,425,523<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
+      <circle cx="488.28" cy="148.66" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
+      <rect x="400.28" y="84.66" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
+      <text class="mono" x="413.28" y="104.66" font-size="11.5" fill="#6e7781">2026-12-19</text>
+      <text class="mono" x="413.28" y="123.66" font-size="13" font-weight="600" fill="#1f2328">86,425,523<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
     </g>
   </g>
   <g class="day-hover">
     <rect x="501.93" y="44" width="27.31" height="180" fill="#ffffff" fill-opacity="0"/>
     <g class="day-detail">
       <line x1="515.59" y1="46" x2="515.59" y2="188" stroke="#2b8ae6" stroke-opacity=".45" stroke-dasharray="3 3"/>
-      <circle cx="515.59" cy="124.52" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
-      <rect x="427.59" y="60.52" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
-      <text class="mono" x="440.59" y="80.52" font-size="11.5" fill="#6e7781">2026-12-20</text>
-      <text class="mono" x="440.59" y="99.52" font-size="13" font-weight="600" fill="#1f2328">121,392,758<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
+      <circle cx="515.59" cy="126.01" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
+      <rect x="427.59" y="62.01" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
+      <text class="mono" x="440.59" y="82.01" font-size="11.5" fill="#6e7781">2026-12-20</text>
+      <text class="mono" x="440.59" y="101.01" font-size="13" font-weight="600" fill="#1f2328">136,180,228<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
     </g>
   </g>
   <g class="day-hover">
     <rect x="529.24" y="44" width="27.31" height="180" fill="#ffffff" fill-opacity="0"/>
     <g class="day-detail">
       <line x1="542.90" y1="46" x2="542.90" y2="188" stroke="#2b8ae6" stroke-opacity=".45" stroke-dasharray="3 3"/>
-      <circle cx="542.90" cy="114.69" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
-      <rect x="454.90" y="50.69" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
-      <text class="mono" x="467.90" y="70.69" font-size="11.5" fill="#6e7781">2026-12-21</text>
-      <text class="mono" x="467.90" y="89.69" font-size="13" font-weight="600" fill="#1f2328">140,200,969<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
+      <circle cx="542.90" cy="124.18" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
+      <rect x="454.90" y="60.18" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
+      <text class="mono" x="467.90" y="80.18" font-size="11.5" fill="#6e7781">2026-12-21</text>
+      <text class="mono" x="467.90" y="99.18" font-size="13" font-weight="600" fill="#1f2328">140,200,969<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
     </g>
   </g>
   <g class="day-hover">
     <rect x="556.55" y="44" width="27.31" height="180" fill="#ffffff" fill-opacity="0"/>
     <g class="day-detail">
       <line x1="570.21" y1="46" x2="570.21" y2="188" stroke="#2b8ae6" stroke-opacity=".45" stroke-dasharray="3 3"/>
-      <circle cx="570.21" cy="72.78" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
-      <rect x="482.21" y="86.78" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
-      <text class="mono" x="495.21" y="106.78" font-size="11.5" fill="#6e7781">2026-12-22</text>
-      <text class="mono" x="495.21" y="125.78" font-size="13" font-weight="600" fill="#1f2328">220,351,870<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
+      <circle cx="570.21" cy="69.81" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
+      <rect x="482.21" y="83.81" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
+      <text class="mono" x="495.21" y="103.81" font-size="11.5" fill="#6e7781">2026-12-22</text>
+      <text class="mono" x="495.21" y="122.81" font-size="13" font-weight="600" fill="#1f2328">259,623,720<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
     </g>
   </g>
   <g class="day-hover">
     <rect x="583.86" y="44" width="27.31" height="180" fill="#ffffff" fill-opacity="0"/>
     <g class="day-detail">
       <line x1="597.52" y1="46" x2="597.52" y2="188" stroke="#2b8ae6" stroke-opacity=".45" stroke-dasharray="3 3"/>
-      <circle cx="597.52" cy="64.00" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
-      <rect x="509.52" y="78.00" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
-      <text class="mono" x="522.52" y="98.00" font-size="11.5" fill="#6e7781">2026-12-23</text>
-      <text class="mono" x="522.52" y="117.00" font-size="13" font-weight="600" fill="#1f2328">237,141,401<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
+      <circle cx="597.52" cy="64.45" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
+      <rect x="509.52" y="78.45" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
+      <text class="mono" x="522.52" y="98.45" font-size="11.5" fill="#6e7781">2026-12-23</text>
+      <text class="mono" x="522.52" y="117.45" font-size="13" font-weight="600" fill="#1f2328">271,408,716<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
     </g>
   </g>
   <g class="day-hover">
     <rect x="611.17" y="44" width="27.31" height="180" fill="#ffffff" fill-opacity="0"/>
     <g class="day-detail">
       <line x1="624.83" y1="46" x2="624.83" y2="188" stroke="#2b8ae6" stroke-opacity=".45" stroke-dasharray="3 3"/>
-      <circle cx="624.83" cy="157.22" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
-      <rect x="536.83" y="93.22" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
-      <text class="mono" x="549.83" y="113.22" font-size="11.5" fill="#6e7781">2026-12-24</text>
-      <text class="mono" x="549.83" y="132.22" font-size="13" font-weight="600" fill="#1f2328">58,871,687<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
+      <circle cx="624.83" cy="161.20" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
+      <rect x="536.83" y="97.20" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
+      <text class="mono" x="549.83" y="117.20" font-size="11.5" fill="#6e7781">2026-12-24</text>
+      <text class="mono" x="549.83" y="136.20" font-size="13" font-weight="600" fill="#1f2328">58,871,687<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
     </g>
   </g>
   <g class="day-hover">
     <rect x="638.48" y="44" width="27.31" height="180" fill="#ffffff" fill-opacity="0"/>
     <g class="day-detail">
       <line x1="652.14" y1="46" x2="652.14" y2="188" stroke="#2b8ae6" stroke-opacity=".45" stroke-dasharray="3 3"/>
-      <circle cx="652.14" cy="139.97" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
-      <rect x="564.14" y="75.97" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
-      <text class="mono" x="577.14" y="95.97" font-size="11.5" fill="#6e7781">2026-12-25</text>
-      <text class="mono" x="577.14" y="114.97" font-size="13" font-weight="600" fill="#1f2328">91,863,198<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
+      <circle cx="652.14" cy="146.18" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
+      <rect x="564.14" y="82.18" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
+      <text class="mono" x="577.14" y="102.18" font-size="11.5" fill="#6e7781">2026-12-25</text>
+      <text class="mono" x="577.14" y="121.18" font-size="13" font-weight="600" fill="#1f2328">91,863,198<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
     </g>
   </g>
   <g class="day-hover">
     <rect x="665.79" y="44" width="27.31" height="180" fill="#ffffff" fill-opacity="0"/>
     <g class="day-detail">
       <line x1="679.45" y1="46" x2="679.45" y2="188" stroke="#2b8ae6" stroke-opacity=".45" stroke-dasharray="3 3"/>
-      <circle cx="679.45" cy="149.66" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
-      <rect x="591.45" y="85.66" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
-      <text class="mono" x="604.45" y="105.66" font-size="11.5" fill="#6e7781">2026-12-26</text>
-      <text class="mono" x="604.45" y="124.66" font-size="13" font-weight="600" fill="#1f2328">73,324,331<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
+      <circle cx="679.45" cy="154.62" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
+      <rect x="591.45" y="90.62" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
+      <text class="mono" x="604.45" y="110.62" font-size="11.5" fill="#6e7781">2026-12-26</text>
+      <text class="mono" x="604.45" y="129.62" font-size="13" font-weight="600" fill="#1f2328">73,324,331<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
     </g>
   </g>
   <g class="day-hover">
     <rect x="693.10" y="44" width="27.31" height="180" fill="#ffffff" fill-opacity="0"/>
     <g class="day-detail">
       <line x1="706.76" y1="46" x2="706.76" y2="188" stroke="#2b8ae6" stroke-opacity=".45" stroke-dasharray="3 3"/>
-      <circle cx="706.76" cy="97.13" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
-      <rect x="618.76" y="111.13" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
-      <text class="mono" x="631.76" y="131.13" font-size="11.5" fill="#6e7781">2026-12-27</text>
-      <text class="mono" x="631.76" y="150.13" font-size="13" font-weight="600" fill="#1f2328">173,776,597<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
+      <circle cx="706.76" cy="108.89" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
+      <rect x="618.76" y="122.89" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
+      <text class="mono" x="631.76" y="142.89" font-size="11.5" fill="#6e7781">2026-12-27</text>
+      <text class="mono" x="631.76" y="161.89" font-size="13" font-weight="600" fill="#1f2328">173,776,597<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
     </g>
   </g>
   <g class="day-hover">
     <rect x="720.41" y="44" width="27.31" height="180" fill="#ffffff" fill-opacity="0"/>
     <g class="day-detail">
       <line x1="734.07" y1="46" x2="734.07" y2="188" stroke="#2b8ae6" stroke-opacity=".45" stroke-dasharray="3 3"/>
-      <circle cx="734.07" cy="135.27" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
-      <rect x="646.07" y="71.27" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
-      <text class="mono" x="659.07" y="91.27" font-size="11.5" fill="#6e7781">2026-12-28</text>
-      <text class="mono" x="659.07" y="110.27" font-size="13" font-weight="600" fill="#1f2328">100,833,245<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
+      <circle cx="734.07" cy="142.10" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
+      <rect x="646.07" y="78.10" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
+      <text class="mono" x="659.07" y="98.10" font-size="11.5" fill="#6e7781">2026-12-28</text>
+      <text class="mono" x="659.07" y="117.10" font-size="13" font-weight="600" fill="#1f2328">100,833,245<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
     </g>
   </g>
   <g class="day-hover">
     <rect x="747.72" y="44" width="27.31" height="180" fill="#ffffff" fill-opacity="0"/>
     <g class="day-detail">
       <line x1="761.38" y1="46" x2="761.38" y2="188" stroke="#2b8ae6" stroke-opacity=".45" stroke-dasharray="3 3"/>
-      <circle cx="761.38" cy="141.60" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
-      <rect x="652.00" y="77.60" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
-      <text class="mono" x="665.00" y="97.60" font-size="11.5" fill="#6e7781">2026-12-29</text>
-      <text class="mono" x="665.00" y="116.60" font-size="13" font-weight="600" fill="#1f2328">88,744,141<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
+      <circle cx="761.38" cy="144.27" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
+      <rect x="652.00" y="80.27" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
+      <text class="mono" x="665.00" y="100.27" font-size="11.5" fill="#6e7781">2026-12-29</text>
+      <text class="mono" x="665.00" y="119.27" font-size="13" font-weight="600" fill="#1f2328">96,056,927<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
     </g>
   </g>
   <g class="day-hover">
     <rect x="775.03" y="44" width="27.31" height="180" fill="#ffffff" fill-opacity="0"/>
     <g class="day-detail">
       <line x1="788.69" y1="46" x2="788.69" y2="188" stroke="#2b8ae6" stroke-opacity=".45" stroke-dasharray="3 3"/>
-      <circle cx="788.69" cy="83.48" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
-      <rect x="652.00" y="97.48" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
-      <text class="mono" x="665.00" y="117.48" font-size="11.5" fill="#6e7781">2026-12-30</text>
-      <text class="mono" x="665.00" y="136.48" font-size="13" font-weight="600" fill="#1f2328">199,878,902<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
+      <circle cx="788.69" cy="64.00" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
+      <rect x="652.00" y="78.00" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
+      <text class="mono" x="665.00" y="98.00" font-size="11.5" fill="#6e7781">2026-12-30</text>
+      <text class="mono" x="665.00" y="117.00" font-size="13" font-weight="600" fill="#1f2328">272,386,870<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
     </g>
   </g>
   <g class="day-hover">
     <rect x="802.34" y="44" width="17.66" height="180" fill="#ffffff" fill-opacity="0"/>
     <g class="day-detail">
       <line x1="816.00" y1="46" x2="816.00" y2="188" stroke="#2b8ae6" stroke-opacity=".45" stroke-dasharray="3 3"/>
-      <circle cx="816.00" cy="176.58" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
-      <rect x="652.00" y="112.58" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
-      <text class="mono" x="665.00" y="132.58" font-size="11.5" fill="#6e7781">2026-12-31</text>
-      <text class="mono" x="665.00" y="151.58" font-size="13" font-weight="600" fill="#1f2328">21,842,843<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
+      <circle cx="816.00" cy="129.32" r="5" fill="#2b8ae6" stroke="#ffffff" stroke-width="2"/>
+      <rect x="652.00" y="65.32" width="176" height="52" rx="8" fill="#ffffff" stroke="#2b8ae6" stroke-opacity=".6" stroke-width="1"/>
+      <text class="mono" x="665.00" y="85.32" font-size="11.5" fill="#6e7781">2026-12-31</text>
+      <text class="mono" x="665.00" y="104.32" font-size="13" font-weight="600" fill="#1f2328">128,899,566<tspan font-weight="400" font-size="10.5" fill="#6e7781"> tokens</tspan></text>
     </g>
   </g>
   <text class="mono meta" x="24" y="214" text-anchor="start" font-size="12" fill="#6e7781">12/2</text>
@@ -355,41 +355,41 @@
   <line x1="284" y1="246" x2="284" y2="506" stroke="#e5e8eb"/>
   <line x1="556" y1="246" x2="556" y2="506" stroke="#e5e8eb"/>
   <text class="cjk meta" x="24" y="260" fill="#1f2328" font-size="13.5" font-weight="600">昨天 Token</text>
-  <text class="mono meta" x="272" y="260" text-anchor="end" fill="#6e7781" font-size="12">199.88M</text>
+  <text class="mono meta" x="272" y="260" text-anchor="end" fill="#6e7781" font-size="12">272.39M</text>
   <g>
-    <title>hy4.1-flash: 68,208,140 tokens</title>
+    <title>hy4.1-flash: 108,185,040 tokens</title>
     <text class="mono meta" x="24" y="295" fill="#1f2328" font-size="11">hy4.1-flash</text>
-    <text class="mono meta" x="272" y="295" text-anchor="end" fill="#6e7781" font-size="11">68.21M</text>
+    <text class="mono meta" x="272" y="295" text-anchor="end" fill="#6e7781" font-size="11">108.19M</text>
     <rect x="24" y="301" width="248" height="7" rx="3.5" fill="#eef1f4"/>
     <rect class="bar" style="animation-delay: 0.35s" x="24" y="301" width="248.00" height="7" rx="3.5" fill="#0bc8a0"/>
   </g>
   <g>
-    <title>deepseek-v4.1-flash-1214: 49,941,471 tokens</title>
+    <title>deepseek-v4.1-flash-1214: 67,893,101 tokens</title>
     <text class="mono meta" x="24" y="333" fill="#1f2328" font-size="11">deepseek-v4.1-flash-1214</text>
-    <text class="mono meta" x="272" y="333" text-anchor="end" fill="#6e7781" font-size="11">49.94M</text>
+    <text class="mono meta" x="272" y="333" text-anchor="end" fill="#6e7781" font-size="11">67.89M</text>
     <rect x="24" y="339" width="248" height="7" rx="3.5" fill="#eef1f4"/>
-    <rect class="bar" style="animation-delay: 0.42s" x="24" y="339" width="181.58" height="7" rx="3.5" fill="#4d6bfe"/>
+    <rect class="bar" style="animation-delay: 0.42s" x="24" y="339" width="155.64" height="7" rx="3.5" fill="#4d6bfe"/>
+  </g>
+  <g>
+    <title>kimi-k3.2-flash: 52,002,647 tokens</title>
+    <text class="mono meta" x="24" y="371" fill="#1f2328" font-size="11">kimi-k3.2-flash</text>
+    <text class="mono meta" x="272" y="371" text-anchor="end" fill="#6e7781" font-size="11">52M</text>
+    <rect x="24" y="377" width="248" height="7" rx="3.5" fill="#eef1f4"/>
+    <rect class="bar" style="animation-delay: 0.49s" x="24" y="377" width="119.21" height="7" rx="3.5" fill="#c6c9ff"/>
   </g>
   <g>
     <title>mai-code-2: 39,488,163 tokens</title>
-    <text class="mono meta" x="24" y="371" fill="#1f2328" font-size="11">mai-code-2</text>
-    <text class="mono meta" x="272" y="371" text-anchor="end" fill="#6e7781" font-size="11">39.49M</text>
-    <rect x="24" y="377" width="248" height="7" rx="3.5" fill="#eef1f4"/>
-    <rect class="bar" style="animation-delay: 0.49s" x="24" y="377" width="143.58" height="7" rx="3.5" fill="#f0d66a"/>
-  </g>
-  <g>
-    <title>kimi-k3.2-flash: 37,423,209 tokens</title>
-    <text class="mono meta" x="24" y="409" fill="#1f2328" font-size="11">kimi-k3.2-flash</text>
-    <text class="mono meta" x="272" y="409" text-anchor="end" fill="#6e7781" font-size="11">37.42M</text>
+    <text class="mono meta" x="24" y="409" fill="#1f2328" font-size="11">mai-code-2</text>
+    <text class="mono meta" x="272" y="409" text-anchor="end" fill="#6e7781" font-size="11">39.49M</text>
     <rect x="24" y="415" width="248" height="7" rx="3.5" fill="#eef1f4"/>
-    <rect class="bar" style="animation-delay: 0.56s" x="24" y="415" width="136.07" height="7" rx="3.5" fill="#c6c9ff"/>
+    <rect class="bar" style="animation-delay: 0.56s" x="24" y="415" width="90.52" height="7" rx="3.5" fill="#f0d66a"/>
   </g>
   <g>
     <title>deepseek-v4.1-flash-1017: 4,560,472 tokens</title>
     <text class="mono meta" x="24" y="447" fill="#1f2328" font-size="11">deepseek-v4.1-flash-1017</text>
     <text class="mono meta" x="272" y="447" text-anchor="end" fill="#6e7781" font-size="11">4.56M</text>
     <rect x="24" y="453" width="248" height="7" rx="3.5" fill="#eef1f4"/>
-    <rect class="bar" style="animation-delay: 0.63s" x="24" y="453" width="16.58" height="7" rx="3.5" fill="#4d6bfe"/>
+    <rect class="bar" style="animation-delay: 0.63s" x="24" y="453" width="10.45" height="7" rx="3.5" fill="#4d6bfe"/>
   </g>
   <g>
     <title>其他: 257,447 tokens</title>
@@ -399,92 +399,92 @@
     <rect class="bar" style="animation-delay: 0.70s" x="24" y="491" width="5.00" height="7" rx="3.5" fill="#9aa3ad"/>
   </g>
   <text class="cjk meta" x="296" y="260" fill="#1f2328" font-size="13.5" font-weight="600">近30天 Token</text>
-  <text class="mono meta" x="544" y="260" text-anchor="end" fill="#6e7781" font-size="12">3.41B</text>
+  <text class="mono meta" x="544" y="260" text-anchor="end" fill="#6e7781" font-size="12">3.79B</text>
   <g>
-    <title>muse-ember-1.1: 1,009,257,728 tokens</title>
+    <title>muse-ember-1.1: 1,082,357,504 tokens</title>
     <text class="mono meta" x="296" y="295" fill="#1f2328" font-size="11">muse-ember-1.1</text>
-    <text class="mono meta" x="544" y="295" text-anchor="end" fill="#6e7781" font-size="11">1.01B</text>
+    <text class="mono meta" x="544" y="295" text-anchor="end" fill="#6e7781" font-size="11">1.08B</text>
     <rect x="296" y="301" width="248" height="7" rx="3.5" fill="#eef1f4"/>
-    <rect class="bar" style="animation-delay: 0.47s" x="296" y="301" width="226.36" height="7" rx="3.5" fill="#f06a7b"/>
+    <rect class="bar" style="animation-delay: 0.47s" x="296" y="301" width="232.43" height="7" rx="3.5" fill="#f06a7b"/>
   </g>
   <g>
-    <title>deepseek-v4.1-flash-1214: 426,742,621 tokens</title>
+    <title>deepseek-v4.1-flash-1214: 582,718,803 tokens</title>
     <text class="mono meta" x="296" y="333" fill="#1f2328" font-size="11">deepseek-v4.1-flash-1214</text>
-    <text class="mono meta" x="544" y="333" text-anchor="end" fill="#6e7781" font-size="11">426.74M</text>
+    <text class="mono meta" x="544" y="333" text-anchor="end" fill="#6e7781" font-size="11">582.72M</text>
     <rect x="296" y="339" width="248" height="7" rx="3.5" fill="#eef1f4"/>
-    <rect class="bar" style="animation-delay: 0.54s" x="296" y="339" width="95.71" height="7" rx="3.5" fill="#4d6bfe"/>
+    <rect class="bar" style="animation-delay: 0.54s" x="296" y="339" width="125.14" height="7" rx="3.5" fill="#4d6bfe"/>
   </g>
   <g>
-    <title>hy4.1-flash: 417,994,423 tokens</title>
+    <title>hy4.1-flash: 512,839,491 tokens</title>
     <text class="mono meta" x="296" y="371" fill="#1f2328" font-size="11">hy4.1-flash</text>
-    <text class="mono meta" x="544" y="371" text-anchor="end" fill="#6e7781" font-size="11">417.99M</text>
+    <text class="mono meta" x="544" y="371" text-anchor="end" fill="#6e7781" font-size="11">512.84M</text>
     <rect x="296" y="377" width="248" height="7" rx="3.5" fill="#eef1f4"/>
-    <rect class="bar" style="animation-delay: 0.61s" x="296" y="377" width="93.75" height="7" rx="3.5" fill="#0bc8a0"/>
+    <rect class="bar" style="animation-delay: 0.61s" x="296" y="377" width="110.13" height="7" rx="3.5" fill="#0bc8a0"/>
   </g>
   <g>
-    <title>hy4-flash: 249,281,548 tokens</title>
+    <title>hy4-flash: 260,591,185 tokens</title>
     <text class="mono meta" x="296" y="409" fill="#1f2328" font-size="11">hy4-flash</text>
-    <text class="mono meta" x="544" y="409" text-anchor="end" fill="#6e7781" font-size="11">249.28M</text>
+    <text class="mono meta" x="544" y="409" text-anchor="end" fill="#6e7781" font-size="11">260.59M</text>
     <rect x="296" y="415" width="248" height="7" rx="3.5" fill="#eef1f4"/>
-    <rect class="bar" style="animation-delay: 0.68s" x="296" y="415" width="55.91" height="7" rx="3.5" fill="#0bc8a0"/>
+    <rect class="bar" style="animation-delay: 0.68s" x="296" y="415" width="55.96" height="7" rx="3.5" fill="#0bc8a0"/>
   </g>
   <g>
     <title>glm-5.4: 199,975,454 tokens</title>
     <text class="mono meta" x="296" y="447" fill="#1f2328" font-size="11">glm-5.4</text>
     <text class="mono meta" x="544" y="447" text-anchor="end" fill="#6e7781" font-size="11">199.98M</text>
     <rect x="296" y="453" width="248" height="7" rx="3.5" fill="#eef1f4"/>
-    <rect class="bar" style="animation-delay: 0.75s" x="296" y="453" width="44.85" height="7" rx="3.5" fill="#4b2e83"/>
+    <rect class="bar" style="animation-delay: 0.75s" x="296" y="453" width="42.94" height="7" rx="3.5" fill="#4b2e83"/>
   </g>
   <g>
-    <title>其他: 1,105,724,651 tokens</title>
+    <title>其他: 1,154,840,099 tokens</title>
     <text class="cjk meta" x="296" y="485" fill="#6e7781" font-size="11">其他</text>
-    <text class="mono meta" x="544" y="485" text-anchor="end" fill="#6e7781" font-size="11">1.11B</text>
+    <text class="mono meta" x="544" y="485" text-anchor="end" fill="#6e7781" font-size="11">1.15B</text>
     <rect x="296" y="491" width="248" height="7" rx="3.5" fill="#eef1f4"/>
     <rect class="bar" style="animation-delay: 0.82s" x="296" y="491" width="248.00" height="7" rx="3.5" fill="#9aa3ad"/>
   </g>
   <text class="cjk meta" x="568" y="260" fill="#1f2328" font-size="13.5" font-weight="600">总计 Token</text>
-  <text class="mono meta" x="816" y="260" text-anchor="end" fill="#6e7781" font-size="12">8.34B</text>
+  <text class="mono meta" x="816" y="260" text-anchor="end" fill="#6e7781" font-size="12">8.45B</text>
   <g>
     <title>muse-ember-1.1: 1,009,257,728 tokens</title>
     <text class="mono meta" x="568" y="295" fill="#1f2328" font-size="11">muse-ember-1.1</text>
     <text class="mono meta" x="816" y="295" text-anchor="end" fill="#6e7781" font-size="11">1.01B</text>
     <rect x="568" y="301" width="248" height="7" rx="3.5" fill="#eef1f4"/>
-    <rect class="bar" style="animation-delay: 0.59s" x="568" y="301" width="55.39" height="7" rx="3.5" fill="#f06a7b"/>
+    <rect class="bar" style="animation-delay: 0.59s" x="568" y="301" width="54.24" height="7" rx="3.5" fill="#f06a7b"/>
   </g>
   <g>
     <title>hy4-flash: 893,219,685 tokens</title>
     <text class="mono meta" x="568" y="333" fill="#1f2328" font-size="11">hy4-flash</text>
     <text class="mono meta" x="816" y="333" text-anchor="end" fill="#6e7781" font-size="11">893.22M</text>
     <rect x="568" y="339" width="248" height="7" rx="3.5" fill="#eef1f4"/>
-    <rect class="bar" style="animation-delay: 0.66s" x="568" y="339" width="49.02" height="7" rx="3.5" fill="#0bc8a0"/>
+    <rect class="bar" style="animation-delay: 0.66s" x="568" y="339" width="48.00" height="7" rx="3.5" fill="#0bc8a0"/>
   </g>
   <g>
     <title>deepseek-v4.1-flash-1017: 820,369,165 tokens</title>
     <text class="mono meta" x="568" y="371" fill="#1f2328" font-size="11">deepseek-v4.1-flash-1017</text>
     <text class="mono meta" x="816" y="371" text-anchor="end" fill="#6e7781" font-size="11">820.37M</text>
     <rect x="568" y="377" width="248" height="7" rx="3.5" fill="#eef1f4"/>
-    <rect class="bar" style="animation-delay: 0.73s" x="568" y="377" width="45.02" height="7" rx="3.5" fill="#4d6bfe"/>
+    <rect class="bar" style="animation-delay: 0.73s" x="568" y="377" width="44.09" height="7" rx="3.5" fill="#4d6bfe"/>
   </g>
   <g>
     <title>hy4: 579,389,664 tokens</title>
     <text class="mono meta" x="568" y="409" fill="#1f2328" font-size="11">hy4</text>
     <text class="mono meta" x="816" y="409" text-anchor="end" fill="#6e7781" font-size="11">579.39M</text>
     <rect x="568" y="415" width="248" height="7" rx="3.5" fill="#eef1f4"/>
-    <rect class="bar" style="animation-delay: 0.80s" x="568" y="415" width="31.80" height="7" rx="3.5" fill="#0bc8a0"/>
+    <rect class="bar" style="animation-delay: 0.80s" x="568" y="415" width="31.14" height="7" rx="3.5" fill="#0bc8a0"/>
   </g>
   <g>
-    <title>step-5-preview: 517,530,920 tokens</title>
-    <text class="mono meta" x="568" y="447" fill="#1f2328" font-size="11">step-5-preview</text>
-    <text class="mono meta" x="816" y="447" text-anchor="end" fill="#6e7781" font-size="11">517.53M</text>
+    <title>deepseek-v4.1-flash-1214: 528,724,950 tokens</title>
+    <text class="mono meta" x="568" y="447" fill="#1f2328" font-size="11">deepseek-v4.1-flash-1214</text>
+    <text class="mono meta" x="816" y="447" text-anchor="end" fill="#6e7781" font-size="11">528.72M</text>
     <rect x="568" y="453" width="248" height="7" rx="3.5" fill="#eef1f4"/>
-    <rect class="bar" style="animation-delay: 0.87s" x="568" y="453" width="28.40" height="7" rx="3.5" fill="#00f5e7"/>
+    <rect class="bar" style="animation-delay: 0.87s" x="568" y="453" width="28.41" height="7" rx="3.5" fill="#4d6bfe"/>
   </g>
   <g>
-    <title>其他: 4,519,074,594 tokens</title>
+    <title>其他: 4,614,937,287 tokens</title>
     <text class="cjk meta" x="568" y="485" fill="#6e7781" font-size="11">其他</text>
-    <text class="mono meta" x="816" y="485" text-anchor="end" fill="#6e7781" font-size="11">4.52B</text>
+    <text class="mono meta" x="816" y="485" text-anchor="end" fill="#6e7781" font-size="11">4.61B</text>
     <rect x="568" y="491" width="248" height="7" rx="3.5" fill="#eef1f4"/>
     <rect class="bar" style="animation-delay: 0.94s" x="568" y="491" width="248.00" height="7" rx="3.5" fill="#9aa3ad"/>
   </g>
-  <text class="mono meta" x="420" y="540" text-anchor="middle" font-size="13" letter-spacing=".2"><tspan fill="#1f2328">8,338,841,756 tokens</tspan><tspan fill="#6e7781"> · 36-day streak</tspan></text>
+  <text class="mono meta" x="420" y="540" text-anchor="middle" font-size="13" letter-spacing=".2"><tspan fill="#1f2328">8,445,898,479 tokens</tspan><tspan fill="#6e7781"> · 36-day streak</tspan></text>
 </svg>
