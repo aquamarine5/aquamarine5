@@ -8,7 +8,7 @@ const vendorPresentation = require('./vendor/vendorPresentation.js');
 const modelAliases = require('./vendor/modelAliases.js');
 
 const HUB_URL = (process.env.TOKEN_MONITOR_HUB_URL
-  || 'https://token-monitor-hub.aquamarine5forever.workers.dev').replace(/\/+$/, '');
+  || 'https://token-monitor-hub.aquamarine5.fun').replace(/\/+$/, '');
 const HUB_SECRET = process.env.TOKEN_MONITOR_HUB_SECRET || '';
 const FALLBACK_ENDPOINT = process.env.TOKEN_MONITOR_PROFILE_URL
   || 'https://leaderboard.javis-ai.com/v1/profiles/50990424';

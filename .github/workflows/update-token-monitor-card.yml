@@ -23,6 +23,7 @@ jobs:
           node-version: 20
       - name: Render card
         env:
+          TOKEN_MONITOR_HUB_URL: https://token-monitor-hub.aquamarine5.fun
           TOKEN_MONITOR_HUB_SECRET: ${{ secrets.TOKEN_MONITOR_HUB_SECRET }}
         run: node scripts/render-token-monitor-card.mjs
       - name: Commit card update
