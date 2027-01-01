@@ -19,7 +19,7 @@
 
 [![My Skills](https://skills-icons.vercel.app/api/icons?i=kotlin,jetpackcompose,javascript,vue,cs,python,java,typescript,blender,unity,androidstudio,ps,cpp&theme=light)](https://skillicons.dev)
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-817%20hrs%2041%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-817%20hrs%2050%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-188%20hrs%2054%20mins-blue?style=flat)
 
@@ -29,17 +29,17 @@
 
 ```text
 🌞 Morning                2049 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.83 % 
-🌆 Daytime                4391 commits        ████████░░░░░░░░░░░░░░░░░   31.77 % 
+🌆 Daytime                4392 commits        ████████░░░░░░░░░░░░░░░░░   31.78 % 
 🌃 Evening                6138 commits        ███████████░░░░░░░░░░░░░░   44.41 % 
 🌙 Night                  1242 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.99 % 
 ```
 📅 **I'm Most Productive on Sunday** 
 
 ```text
-Monday                   1854 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.42 % 
+Monday                   1854 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.41 % 
 Tuesday                  1887 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.65 % 
 Wednesday                1752 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.68 % 
-Thursday                 2020 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.62 % 
+Thursday                 2021 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.62 % 
 Friday                   2010 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.54 % 
 Saturday                 1999 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.46 % 
 Sunday                   2298 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.63 % 
@@ -50,18 +50,18 @@ Sunday                   2298 commits        ████░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    22 hrs 39 mins      ██████████████░░░░░░░░░░░   56.92 % 
-Markdown                 6 hrs 50 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.20 % 
-JavaScript               3 hrs 52 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.76 % 
-Python                   2 hrs 37 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.60 % 
-Text                     1 hr 34 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.98 % 
+Other                    22 hrs 7 mins       ███████████████░░░░░░░░░░   59.58 % 
+Markdown                 5 hrs 31 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.86 % 
+JavaScript               4 hrs 1 min         ███░░░░░░░░░░░░░░░░░░░░░░   10.84 % 
+Python                   2 hrs 24 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.51 % 
+Text                     1 hr 7 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.03 % 
 
 🔥 Editors: 
-Edge                     12 hrs 27 mins      ████████░░░░░░░░░░░░░░░░░   31.32 % 
-PowerPoint               8 hrs 51 mins       ██████░░░░░░░░░░░░░░░░░░░   22.27 % 
-Word                     6 hrs 45 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.97 % 
-Unknown Editor           3 hrs 56 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.91 % 
-code                     3 hrs 29 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.79 % 
+Edge                     12 hrs 57 mins      █████████░░░░░░░░░░░░░░░░   34.88 % 
+PowerPoint               6 hrs 38 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.89 % 
+Word                     6 hrs 9 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.59 % 
+Unknown Editor           3 hrs 56 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.62 % 
+code                     3 hrs 29 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.42 % 
 ```
 
 
